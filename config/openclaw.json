@@ -1,0 +1,88 @@
+{
+  "agent": {
+    "model": "anthropic/claude-opus-4-6",
+    "fallbackModels": [
+      "anthropic/claude-sonnet-4-5",
+      "google/gemini-3-flash"
+    ],
+    "name": "IVAN",
+    "thinking": "high"
+  },
+
+  "agents": {
+    "defaults": {
+      "workspace": "~/.openclaw/workspace",
+      "compaction": {
+        "reserveTokensFloor": 20000,
+        "memoryFlush": {
+          "enabled": true,
+          "softThresholdTokens": 4000,
+          "systemPrompt": "Session nearing compaction. Store all critical Capital Upfitters job data, client info, and decisions to MEMORY.md now.",
+          "prompt": "Write any lasting business notes, client info, or decisions to MEMORY.md and today's memory/YYYY-MM-DD.md; reply with NO_REPLY if nothing critical to store."
+        }
+      }
+    }
+  },
+
+  "channels": {
+    "telegram": {
+      "botToken": "YOUR_TELEGRAM_BOT_TOKEN_HERE",
+      "allowFrom": ["YOUR_TELEGRAM_USER_ID_HERE"],
+      "groups": {
+        "*": {
+          "requireMention": true
+        }
+      }
+    }
+  },
+
+  "heartbeat": {
+    "enabled": true,
+    "intervalSeconds": 1800,
+    "quietHoursStart": "22:00",
+    "quietHoursEnd": "07:00",
+    "timezone": "America/New_York"
+  },
+
+  "browser": {
+    "enabled": true,
+    "color": "#FF4500"
+  },
+
+  "memory": {
+    "vector": {
+      "enabled": true,
+      "provider": "anthropic"
+    }
+  },
+
+  "skills": {
+    "load": {
+      "watch": true,
+      "watchDebounceMs": 250
+    },
+    "entries": {
+      "fleet-tracker": {
+        "enabled": true
+      },
+      "inbox-monitor": {
+        "enabled": true
+      },
+      "daily-briefing": {
+        "enabled": true
+      },
+      "vendor-lookup": {
+        "enabled": true
+      },
+      "github-ops": {
+        "enabled": true
+      },
+      "voice-standup": {
+        "enabled": true
+      },
+      "mission-control": {
+        "enabled": true
+      }
+    }
+  }
+}
