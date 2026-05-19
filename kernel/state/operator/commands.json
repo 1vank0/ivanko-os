@@ -1,0 +1,1676 @@
+{
+  "commands": [
+    {
+      "id": "CMD-36ea00b0",
+      "text": "create blog plan",
+      "division": "capital-upfitters",
+      "mission": "operations-mission-2e62",
+      "status": "completed",
+      "created_at": "2026-05-19T11:20:46.248Z",
+      "result": {
+        "kind": "mission_created",
+        "mission": {
+          "schema": "ivanko.mission.v3",
+          "id": "mission-operations-mission-2e62",
+          "slug": "operations-mission-2e62",
+          "name": "Operations Mission",
+          "type": "Operations",
+          "definition": "A long-running operational objective managed by AI agents.",
+          "division": "capital-upfitters",
+          "status": "Planning",
+          "priority": "medium",
+          "due_date": null,
+          "owner_agent": "rick",
+          "assigned_agents": [
+            "rick",
+            "operations-planner"
+          ],
+          "tools_needed": [],
+          "approval_routing": [
+            "outbound actions",
+            "spend",
+            "publishing",
+            "deployments"
+          ],
+          "success_criteria": "Operator-defined success criteria; refine in mission brief.",
+          "objective": "blog plan",
+          "starting_prompt": "create blog plan",
+          "room": {
+            "name": "OPERATIONS MISSION ROOM",
+            "path": "missions/operations-mission-2e62/room",
+            "type": "persistent_ai_operational_collaboration"
+          },
+          "memory_context": "missions/operations-mission-2e62/memory",
+          "workflows": [],
+          "task_graph": "missions/operations-mission-2e62/tasks/task-graph.json",
+          "reporting": {
+            "cadence": "on_change_and_daily_when_active",
+            "reports_path": "missions/operations-mission-2e62/room/reports",
+            "executive_summary_required": true
+          },
+          "logs_path": "missions/operations-mission-2e62/room/logs/events.jsonl",
+          "created_at": "2026-05-19T11:20:46.257Z",
+          "updated_at": "2026-05-19T11:20:46.257Z",
+          "deleted_at": null
+        },
+        "tasks": [
+          {
+            "id": "TASK-c2cb4a28",
+            "title": "Clarify objective",
+            "description": "create blog plan",
+            "status": "queued",
+            "priority": "high",
+            "assigned_agent": "rick",
+            "assigned_to": "rick",
+            "model_route": "large_planning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "rick"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T11:20:46.261Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T11:20:46.261Z",
+            "updated_at": "2026-05-19T11:20:46.261Z"
+          },
+          {
+            "id": "TASK-c56e6505",
+            "title": "Research operating context",
+            "description": "create blog plan",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "operations-planner",
+            "assigned_to": "operations-planner",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "rick"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T11:20:46.262Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T11:20:46.262Z",
+            "updated_at": "2026-05-19T11:20:46.262Z"
+          },
+          {
+            "id": "TASK-9646f501",
+            "title": "Draft recommendation",
+            "description": "create blog plan",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "rick",
+            "assigned_to": "rick",
+            "model_route": "large_planning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "rick"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T11:20:46.265Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T11:20:46.265Z",
+            "updated_at": "2026-05-19T11:20:46.265Z"
+          },
+          {
+            "id": "TASK-b6d7ca67",
+            "title": "Route approval if consequential",
+            "description": "create blog plan",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "operations-planner",
+            "assigned_to": "operations-planner",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "rick"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T11:20:46.267Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T11:20:46.267Z",
+            "updated_at": "2026-05-19T11:20:46.267Z"
+          }
+        ],
+        "output": {
+          "id": "OUT-49e2b6f0",
+          "title": "Mission kickoff: Operations Mission",
+          "type": "markdown",
+          "mission": "operations-mission-2e62",
+          "task_id": "TASK-c2cb4a28",
+          "agent": "rick",
+          "status": "draft",
+          "content": "Command received: create blog plan\n\nMission created for capital-upfitters.\n\nInitial tasks:\n- Clarify objective → rick\n- Research operating context → operations-planner\n- Draft recommendation → rick\n- Route approval if consequential → operations-planner\n\nNext action: review mission brief and run first task.",
+          "preview": "Command received: create blog plan\n\nMission created for capital-upfitters.\n\nInitial tasks:\n- Clarify objective → rick\n- Research operating context → operations-planner\n- Draft recommendation → rick\n- Route approval if consequential → operations-planner\n\nNext action: review mission brief and run firs",
+          "created_at": "2026-05-19T11:20:46.269Z",
+          "updated_at": "2026-05-19T11:20:46.269Z",
+          "approved_at": null,
+          "exported": false
+        }
+      }
+    },
+    {
+      "id": "CMD-8cdd496b",
+      "text": "Have Local SEO Strategist generate Rockville page recommendations",
+      "division": "capital-upfitters",
+      "mission": "seo-mission-871d",
+      "status": "completed",
+      "created_at": "2026-05-19T05:34:23.077Z",
+      "result": {
+        "kind": "task_created",
+        "task": {
+          "id": "TASK-782d0a89",
+          "title": "Have Local SEO Strategist generate Rockville page recommendations",
+          "description": "Have Local SEO Strategist generate Rockville page recommendations",
+          "status": "queued",
+          "priority": "medium",
+          "assigned_agent": "local-seo-strategist",
+          "assigned_to": "local-seo-strategist",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T05:34:23.078Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:34:23.078Z",
+          "updated_at": "2026-05-19T05:34:23.078Z"
+        },
+        "output": {
+          "id": "OUT-39c9041a",
+          "title": "Command output: Have Local SEO Strategist generate Rockville page recommendations",
+          "type": "markdown",
+          "mission": "seo-mission-871d",
+          "task_id": "TASK-782d0a89",
+          "agent": "local-seo-strategist",
+          "status": "draft",
+          "content": "Command: Have Local SEO Strategist generate Rockville page recommendations\n\nPersistent task created in mission seo-mission-871d.\nAssigned agent: local-seo-strategist.\nModel route: critical_reasoning.\n\nPlaceholder execution result: task is queued for AI/tool execution. The workflow state is real and persistent.",
+          "preview": "Command: Have Local SEO Strategist generate Rockville page recommendations\n\nPersistent task created in mission seo-mission-871d.\nAssigned agent: local-seo-strategist.\nModel route: critical_reasoning.\n\nPlaceholder execution result: task is queued for AI/tool execution. The workflow state is real and ",
+          "created_at": "2026-05-19T05:34:23.078Z",
+          "updated_at": "2026-05-19T05:34:23.078Z",
+          "approved_at": null,
+          "exported": false
+        }
+      }
+    },
+    {
+      "id": "CMD-f2a85293",
+      "text": "Create a new HVAC venture research mission.",
+      "division": "ventures",
+      "mission": "new-venture-mission-378c",
+      "status": "completed",
+      "created_at": "2026-05-19T05:34:23.068Z",
+      "result": {
+        "kind": "mission_created",
+        "mission": {
+          "schema": "ivanko.mission.v3",
+          "id": "mission-new-venture-mission-378c",
+          "slug": "new-venture-mission-378c",
+          "name": "New Venture Mission",
+          "type": "New Venture",
+          "definition": "A long-running operational objective managed by AI agents.",
+          "division": "ventures",
+          "status": "Planning",
+          "priority": "medium",
+          "due_date": null,
+          "owner_agent": "rick",
+          "assigned_agents": [
+            "venture-research-agent",
+            "local-market-analyst",
+            "brand-strategist",
+            "web-architect",
+            "licensing-research-agent",
+            "operations-planner"
+          ],
+          "tools_needed": [],
+          "approval_routing": [
+            "outbound actions",
+            "spend",
+            "publishing",
+            "deployments"
+          ],
+          "success_criteria": "Operator-defined success criteria; refine in mission brief.",
+          "objective": "new HVAC venture research mission.",
+          "starting_prompt": "Create a new HVAC venture research mission.",
+          "room": {
+            "name": "NEW VENTURE MISSION ROOM",
+            "path": "missions/new-venture-mission-378c/room",
+            "type": "persistent_ai_operational_collaboration"
+          },
+          "memory_context": "missions/new-venture-mission-378c/memory",
+          "workflows": [],
+          "task_graph": "missions/new-venture-mission-378c/tasks/task-graph.json",
+          "reporting": {
+            "cadence": "on_change_and_daily_when_active",
+            "reports_path": "missions/new-venture-mission-378c/room/reports",
+            "executive_summary_required": true
+          },
+          "logs_path": "missions/new-venture-mission-378c/room/logs/events.jsonl",
+          "created_at": "2026-05-19T05:34:23.069Z",
+          "updated_at": "2026-05-19T05:34:23.069Z",
+          "deleted_at": null
+        },
+        "tasks": [
+          {
+            "id": "TASK-1df7d81e",
+            "title": "Research local market",
+            "description": "Create a new HVAC venture research mission.",
+            "status": "queued",
+            "priority": "high",
+            "assigned_agent": "venture-research-agent",
+            "assigned_to": "venture-research-agent",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "rick"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:34:23.070Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:34:23.070Z",
+            "updated_at": "2026-05-19T05:34:23.070Z"
+          },
+          {
+            "id": "TASK-4c08d488",
+            "title": "Identify high-margin services",
+            "description": "Create a new HVAC venture research mission.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "local-market-analyst",
+            "assigned_to": "local-market-analyst",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "rick"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:34:23.071Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:34:23.071Z",
+            "updated_at": "2026-05-19T05:34:23.071Z"
+          },
+          {
+            "id": "TASK-f8cebc85",
+            "title": "Draft launch blueprint",
+            "description": "Create a new HVAC venture research mission.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "brand-strategist",
+            "assigned_to": "brand-strategist",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "rick"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:34:23.071Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:34:23.071Z",
+            "updated_at": "2026-05-19T05:34:23.071Z"
+          },
+          {
+            "id": "TASK-8bdc0b3c",
+            "title": "Check licensing requirements",
+            "description": "Create a new HVAC venture research mission.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "web-architect",
+            "assigned_to": "web-architect",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "rick"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:34:23.072Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:34:23.072Z",
+            "updated_at": "2026-05-19T05:34:23.072Z"
+          }
+        ],
+        "output": {
+          "id": "OUT-f8dda497",
+          "title": "Mission kickoff: New Venture Mission",
+          "type": "markdown",
+          "mission": "new-venture-mission-378c",
+          "task_id": "TASK-1df7d81e",
+          "agent": "rick",
+          "status": "draft",
+          "content": "Command received: Create a new HVAC venture research mission.\n\nMission created for ventures.\n\nInitial tasks:\n- Research local market → venture-research-agent\n- Identify high-margin services → local-market-analyst\n- Draft launch blueprint → brand-strategist\n- Check licensing requirements → web-architect\n\nNext action: review mission brief and run first task.",
+          "preview": "Command received: Create a new HVAC venture research mission.\n\nMission created for ventures.\n\nInitial tasks:\n- Research local market → venture-research-agent\n- Identify high-margin services → local-market-analyst\n- Draft launch blueprint → brand-strategist\n- Check licensing requirements → web-archit",
+          "created_at": "2026-05-19T05:34:23.072Z",
+          "updated_at": "2026-05-19T05:34:23.072Z",
+          "approved_at": null,
+          "exported": false
+        }
+      }
+    },
+    {
+      "id": "CMD-36af9529",
+      "text": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+      "division": "capital-upfitters",
+      "mission": "seo-mission-871d",
+      "status": "completed",
+      "created_at": "2026-05-19T05:34:23.057Z",
+      "result": {
+        "kind": "mission_created",
+        "mission": {
+          "schema": "ivanko.mission.v3",
+          "id": "mission-seo-mission-871d",
+          "slug": "seo-mission-871d",
+          "name": "SEO Mission",
+          "type": "SEO",
+          "definition": "A long-running operational objective managed by AI agents.",
+          "division": "capital-upfitters",
+          "status": "Planning",
+          "priority": "medium",
+          "due_date": null,
+          "owner_agent": "jeff",
+          "assigned_agents": [
+            "seo-analyst",
+            "keyword-research-agent",
+            "competitor-monitor",
+            "schema-optimizer",
+            "local-seo-strategist"
+          ],
+          "tools_needed": [],
+          "approval_routing": [
+            "outbound actions",
+            "spend",
+            "publishing",
+            "deployments"
+          ],
+          "success_criteria": "Operator-defined success criteria; refine in mission brief.",
+          "objective": "SEO mission: Capital Upfitters to improve bedliner pages.",
+          "starting_prompt": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+          "room": {
+            "name": "SEO MISSION ROOM",
+            "path": "missions/seo-mission-871d/room",
+            "type": "persistent_ai_operational_collaboration"
+          },
+          "memory_context": "missions/seo-mission-871d/memory",
+          "workflows": [],
+          "task_graph": "missions/seo-mission-871d/tasks/task-graph.json",
+          "reporting": {
+            "cadence": "on_change_and_daily_when_active",
+            "reports_path": "missions/seo-mission-871d/room/reports",
+            "executive_summary_required": true
+          },
+          "logs_path": "missions/seo-mission-871d/room/logs/events.jsonl",
+          "created_at": "2026-05-19T05:34:23.062Z",
+          "updated_at": "2026-05-19T05:34:23.062Z",
+          "deleted_at": null
+        },
+        "tasks": [
+          {
+            "id": "TASK-2817d0a7",
+            "title": "Audit current bedliner/service page opportunity",
+            "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+            "status": "queued",
+            "priority": "high",
+            "assigned_agent": "seo-analyst",
+            "assigned_to": "seo-analyst",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "jeff"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:34:23.063Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:34:23.063Z",
+            "updated_at": "2026-05-19T05:34:23.063Z"
+          },
+          {
+            "id": "TASK-f733af25",
+            "title": "Build keyword map",
+            "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "keyword-research-agent",
+            "assigned_to": "keyword-research-agent",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "jeff"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:34:23.064Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:34:23.064Z",
+            "updated_at": "2026-05-19T05:34:23.064Z"
+          },
+          {
+            "id": "TASK-c4597411",
+            "title": "Compare top competitors",
+            "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "competitor-monitor",
+            "assigned_to": "competitor-monitor",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "jeff"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:34:23.065Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:34:23.065Z",
+            "updated_at": "2026-05-19T05:34:23.065Z"
+          },
+          {
+            "id": "TASK-58067fff",
+            "title": "Draft page/content recommendations",
+            "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "schema-optimizer",
+            "assigned_to": "schema-optimizer",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "jeff"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:34:23.065Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:34:23.065Z",
+            "updated_at": "2026-05-19T05:34:23.065Z"
+          }
+        ],
+        "output": {
+          "id": "OUT-9111245d",
+          "title": "Mission kickoff: SEO Mission",
+          "type": "markdown",
+          "mission": "seo-mission-871d",
+          "task_id": "TASK-2817d0a7",
+          "agent": "jeff",
+          "status": "draft",
+          "content": "Command received: Create an SEO mission for Capital Upfitters to improve bedliner pages.\n\nMission created for capital-upfitters.\n\nInitial tasks:\n- Audit current bedliner/service page opportunity → seo-analyst\n- Build keyword map → keyword-research-agent\n- Compare top competitors → competitor-monitor\n- Draft page/content recommendations → schema-optimizer\n\nNext action: review mission brief and run first task.",
+          "preview": "Command received: Create an SEO mission for Capital Upfitters to improve bedliner pages.\n\nMission created for capital-upfitters.\n\nInitial tasks:\n- Audit current bedliner/service page opportunity → seo-analyst\n- Build keyword map → keyword-research-agent\n- Compare top competitors → competitor-monitor",
+          "created_at": "2026-05-19T05:34:23.066Z",
+          "updated_at": "2026-05-19T05:34:23.066Z",
+          "approved_at": null,
+          "exported": false
+        }
+      }
+    },
+    {
+      "id": "CMD-f7090f52",
+      "text": "Create a new HVAC venture research mission.",
+      "division": "ventures",
+      "mission": "new-venture-mission-af39",
+      "status": "completed",
+      "created_at": "2026-05-19T05:33:48.193Z",
+      "result": {
+        "kind": "mission_created",
+        "mission": {
+          "schema": "ivanko.mission.v3",
+          "id": "mission-new-venture-mission-af39",
+          "slug": "new-venture-mission-af39",
+          "name": "New Venture Mission",
+          "type": "New Venture",
+          "definition": "A long-running operational objective managed by AI agents.",
+          "division": "ventures",
+          "status": "Planning",
+          "priority": "medium",
+          "due_date": null,
+          "owner_agent": "rick",
+          "assigned_agents": [
+            "venture-research-agent",
+            "local-market-analyst",
+            "brand-strategist",
+            "web-architect",
+            "licensing-research-agent",
+            "operations-planner"
+          ],
+          "tools_needed": [],
+          "approval_routing": [
+            "outbound actions",
+            "spend",
+            "publishing",
+            "deployments"
+          ],
+          "success_criteria": "Operator-defined success criteria; refine in mission brief.",
+          "objective": "new HVAC venture research mission.",
+          "starting_prompt": "Create a new HVAC venture research mission.",
+          "room": {
+            "name": "NEW VENTURE MISSION ROOM",
+            "path": "missions/new-venture-mission-af39/room",
+            "type": "persistent_ai_operational_collaboration"
+          },
+          "memory_context": "missions/new-venture-mission-af39/memory",
+          "workflows": [],
+          "task_graph": "missions/new-venture-mission-af39/tasks/task-graph.json",
+          "reporting": {
+            "cadence": "on_change_and_daily_when_active",
+            "reports_path": "missions/new-venture-mission-af39/room/reports",
+            "executive_summary_required": true
+          },
+          "logs_path": "missions/new-venture-mission-af39/room/logs/events.jsonl",
+          "created_at": "2026-05-19T05:33:48.194Z",
+          "updated_at": "2026-05-19T05:33:48.194Z",
+          "deleted_at": null
+        },
+        "tasks": [
+          {
+            "id": "TASK-04f2940a",
+            "title": "Research local market",
+            "description": "Create a new HVAC venture research mission.",
+            "status": "queued",
+            "priority": "high",
+            "assigned_agent": "venture-research-agent",
+            "assigned_to": "venture-research-agent",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "rick"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:33:48.195Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:33:48.195Z",
+            "updated_at": "2026-05-19T05:33:48.195Z"
+          },
+          {
+            "id": "TASK-0d28e9b6",
+            "title": "Identify high-margin services",
+            "description": "Create a new HVAC venture research mission.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "local-market-analyst",
+            "assigned_to": "local-market-analyst",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "rick"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:33:48.195Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:33:48.195Z",
+            "updated_at": "2026-05-19T05:33:48.195Z"
+          },
+          {
+            "id": "TASK-3fa852cb",
+            "title": "Draft launch blueprint",
+            "description": "Create a new HVAC venture research mission.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "brand-strategist",
+            "assigned_to": "brand-strategist",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "rick"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:33:48.196Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:33:48.196Z",
+            "updated_at": "2026-05-19T05:33:48.196Z"
+          },
+          {
+            "id": "TASK-9e638f1f",
+            "title": "Check licensing requirements",
+            "description": "Create a new HVAC venture research mission.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "web-architect",
+            "assigned_to": "web-architect",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "rick"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:33:48.196Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:33:48.196Z",
+            "updated_at": "2026-05-19T05:33:48.196Z"
+          }
+        ],
+        "output": {
+          "id": "OUT-078710b8",
+          "title": "Mission kickoff: New Venture Mission",
+          "type": "markdown",
+          "mission": "new-venture-mission-af39",
+          "task_id": "TASK-04f2940a",
+          "agent": "rick",
+          "status": "draft",
+          "content": "Command received: Create a new HVAC venture research mission.\n\nMission created for ventures.\n\nInitial tasks:\n- Research local market → venture-research-agent\n- Identify high-margin services → local-market-analyst\n- Draft launch blueprint → brand-strategist\n- Check licensing requirements → web-architect\n\nNext action: review mission brief and run first task.",
+          "preview": "Command received: Create a new HVAC venture research mission.\n\nMission created for ventures.\n\nInitial tasks:\n- Research local market → venture-research-agent\n- Identify high-margin services → local-market-analyst\n- Draft launch blueprint → brand-strategist\n- Check licensing requirements → web-archit",
+          "created_at": "2026-05-19T05:33:48.197Z",
+          "updated_at": "2026-05-19T05:33:48.197Z",
+          "approved_at": null,
+          "exported": false
+        }
+      }
+    },
+    {
+      "id": "CMD-61f293bd",
+      "text": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+      "division": "capital-upfitters",
+      "mission": "seo-mission-d32b",
+      "status": "completed",
+      "created_at": "2026-05-19T05:33:48.182Z",
+      "result": {
+        "kind": "mission_created",
+        "mission": {
+          "schema": "ivanko.mission.v3",
+          "id": "mission-seo-mission-d32b",
+          "slug": "seo-mission-d32b",
+          "name": "SEO Mission",
+          "type": "SEO",
+          "definition": "A long-running operational objective managed by AI agents.",
+          "division": "capital-upfitters",
+          "status": "Planning",
+          "priority": "medium",
+          "due_date": null,
+          "owner_agent": "jeff",
+          "assigned_agents": [
+            "seo-analyst",
+            "keyword-research-agent",
+            "competitor-monitor",
+            "schema-optimizer",
+            "local-seo-strategist"
+          ],
+          "tools_needed": [],
+          "approval_routing": [
+            "outbound actions",
+            "spend",
+            "publishing",
+            "deployments"
+          ],
+          "success_criteria": "Operator-defined success criteria; refine in mission brief.",
+          "objective": "SEO mission: Capital Upfitters to improve bedliner pages.",
+          "starting_prompt": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+          "room": {
+            "name": "SEO MISSION ROOM",
+            "path": "missions/seo-mission-d32b/room",
+            "type": "persistent_ai_operational_collaboration"
+          },
+          "memory_context": "missions/seo-mission-d32b/memory",
+          "workflows": [],
+          "task_graph": "missions/seo-mission-d32b/tasks/task-graph.json",
+          "reporting": {
+            "cadence": "on_change_and_daily_when_active",
+            "reports_path": "missions/seo-mission-d32b/room/reports",
+            "executive_summary_required": true
+          },
+          "logs_path": "missions/seo-mission-d32b/room/logs/events.jsonl",
+          "created_at": "2026-05-19T05:33:48.186Z",
+          "updated_at": "2026-05-19T05:33:48.186Z",
+          "deleted_at": null
+        },
+        "tasks": [
+          {
+            "id": "TASK-6754b124",
+            "title": "Audit current bedliner/service page opportunity",
+            "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+            "status": "queued",
+            "priority": "high",
+            "assigned_agent": "seo-analyst",
+            "assigned_to": "seo-analyst",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "jeff"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:33:48.188Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:33:48.188Z",
+            "updated_at": "2026-05-19T05:33:48.188Z"
+          },
+          {
+            "id": "TASK-571fa347",
+            "title": "Build keyword map",
+            "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "keyword-research-agent",
+            "assigned_to": "keyword-research-agent",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "jeff"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:33:48.189Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:33:48.189Z",
+            "updated_at": "2026-05-19T05:33:48.189Z"
+          },
+          {
+            "id": "TASK-66e536db",
+            "title": "Compare top competitors",
+            "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "competitor-monitor",
+            "assigned_to": "competitor-monitor",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "jeff"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:33:48.189Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:33:48.189Z",
+            "updated_at": "2026-05-19T05:33:48.189Z"
+          },
+          {
+            "id": "TASK-be98e5cb",
+            "title": "Draft page/content recommendations",
+            "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "schema-optimizer",
+            "assigned_to": "schema-optimizer",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "jeff"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:33:48.190Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:33:48.190Z",
+            "updated_at": "2026-05-19T05:33:48.190Z"
+          }
+        ],
+        "output": {
+          "id": "OUT-cab7bfa0",
+          "title": "Mission kickoff: SEO Mission",
+          "type": "markdown",
+          "mission": "seo-mission-d32b",
+          "task_id": "TASK-6754b124",
+          "agent": "jeff",
+          "status": "draft",
+          "content": "Command received: Create an SEO mission for Capital Upfitters to improve bedliner pages.\n\nMission created for capital-upfitters.\n\nInitial tasks:\n- Audit current bedliner/service page opportunity → seo-analyst\n- Build keyword map → keyword-research-agent\n- Compare top competitors → competitor-monitor\n- Draft page/content recommendations → schema-optimizer\n\nNext action: review mission brief and run first task.",
+          "preview": "Command received: Create an SEO mission for Capital Upfitters to improve bedliner pages.\n\nMission created for capital-upfitters.\n\nInitial tasks:\n- Audit current bedliner/service page opportunity → seo-analyst\n- Build keyword map → keyword-research-agent\n- Compare top competitors → competitor-monitor",
+          "created_at": "2026-05-19T05:33:48.190Z",
+          "updated_at": "2026-05-19T05:33:48.190Z",
+          "approved_at": null,
+          "exported": false
+        }
+      }
+    },
+    {
+      "id": "CMD-25a2c990",
+      "text": "Create a new HVAC venture research mission.",
+      "division": "ventures",
+      "mission": "new-venture-mission-dd2a",
+      "status": "completed",
+      "created_at": "2026-05-19T05:33:16.241Z",
+      "result": {
+        "kind": "mission_created",
+        "mission": {
+          "schema": "ivanko.mission.v3",
+          "id": "mission-new-venture-mission-dd2a",
+          "slug": "new-venture-mission-dd2a",
+          "name": "New Venture Mission",
+          "type": "New Venture",
+          "definition": "A long-running operational objective managed by AI agents.",
+          "division": "ventures",
+          "status": "Planning",
+          "priority": "medium",
+          "due_date": null,
+          "owner_agent": "rick",
+          "assigned_agents": [
+            "venture-research-agent",
+            "local-market-analyst",
+            "brand-strategist",
+            "web-architect",
+            "licensing-research-agent",
+            "operations-planner"
+          ],
+          "tools_needed": [],
+          "approval_routing": [
+            "outbound actions",
+            "spend",
+            "publishing",
+            "deployments"
+          ],
+          "success_criteria": "Operator-defined success criteria; refine in mission brief.",
+          "objective": "new HVAC venture research mission.",
+          "starting_prompt": "Create a new HVAC venture research mission.",
+          "room": {
+            "name": "NEW VENTURE MISSION ROOM",
+            "path": "missions/new-venture-mission-dd2a/room",
+            "type": "persistent_ai_operational_collaboration"
+          },
+          "memory_context": "missions/new-venture-mission-dd2a/memory",
+          "workflows": [],
+          "task_graph": "missions/new-venture-mission-dd2a/tasks/task-graph.json",
+          "reporting": {
+            "cadence": "on_change_and_daily_when_active",
+            "reports_path": "missions/new-venture-mission-dd2a/room/reports",
+            "executive_summary_required": true
+          },
+          "logs_path": "missions/new-venture-mission-dd2a/room/logs/events.jsonl",
+          "created_at": "2026-05-19T05:33:16.241Z",
+          "updated_at": "2026-05-19T05:33:16.241Z",
+          "deleted_at": null
+        },
+        "tasks": [
+          {
+            "id": "TASK-286a50a0",
+            "title": "Research local market",
+            "description": "Create a new HVAC venture research mission.",
+            "status": "queued",
+            "priority": "high",
+            "assigned_agent": "venture-research-agent",
+            "assigned_to": "venture-research-agent",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "rick"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:33:16.243Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:33:16.243Z",
+            "updated_at": "2026-05-19T05:33:16.243Z"
+          },
+          {
+            "id": "TASK-799217f5",
+            "title": "Identify high-margin services",
+            "description": "Create a new HVAC venture research mission.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "local-market-analyst",
+            "assigned_to": "local-market-analyst",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "rick"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:33:16.243Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:33:16.243Z",
+            "updated_at": "2026-05-19T05:33:16.243Z"
+          },
+          {
+            "id": "TASK-6c19fc1b",
+            "title": "Draft launch blueprint",
+            "description": "Create a new HVAC venture research mission.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "brand-strategist",
+            "assigned_to": "brand-strategist",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "rick"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:33:16.244Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:33:16.244Z",
+            "updated_at": "2026-05-19T05:33:16.244Z"
+          },
+          {
+            "id": "TASK-466e0837",
+            "title": "Check licensing requirements",
+            "description": "Create a new HVAC venture research mission.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "web-architect",
+            "assigned_to": "web-architect",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "rick"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:33:16.244Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:33:16.244Z",
+            "updated_at": "2026-05-19T05:33:16.244Z"
+          }
+        ],
+        "output": {
+          "id": "OUT-d709b5ac",
+          "title": "Mission kickoff: New Venture Mission",
+          "type": "markdown",
+          "mission": "new-venture-mission-dd2a",
+          "task_id": "TASK-286a50a0",
+          "agent": "rick",
+          "status": "draft",
+          "content": "Command received: Create a new HVAC venture research mission.\n\nMission created for ventures.\n\nInitial tasks:\n- Research local market → venture-research-agent\n- Identify high-margin services → local-market-analyst\n- Draft launch blueprint → brand-strategist\n- Check licensing requirements → web-architect\n\nNext action: review mission brief and run first task.",
+          "preview": "Command received: Create a new HVAC venture research mission.\n\nMission created for ventures.\n\nInitial tasks:\n- Research local market → venture-research-agent\n- Identify high-margin services → local-market-analyst\n- Draft launch blueprint → brand-strategist\n- Check licensing requirements → web-archit",
+          "created_at": "2026-05-19T05:33:16.245Z",
+          "updated_at": "2026-05-19T05:33:16.245Z",
+          "approved_at": null,
+          "exported": false
+        }
+      }
+    },
+    {
+      "id": "CMD-5c6cce17",
+      "text": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+      "division": "capital-upfitters",
+      "mission": "seo-mission-8eb6",
+      "status": "completed",
+      "created_at": "2026-05-19T05:33:16.230Z",
+      "result": {
+        "kind": "mission_created",
+        "mission": {
+          "schema": "ivanko.mission.v3",
+          "id": "mission-seo-mission-8eb6",
+          "slug": "seo-mission-8eb6",
+          "name": "SEO Mission",
+          "type": "SEO",
+          "definition": "A long-running operational objective managed by AI agents.",
+          "division": "capital-upfitters",
+          "status": "Planning",
+          "priority": "medium",
+          "due_date": null,
+          "owner_agent": "jeff",
+          "assigned_agents": [
+            "seo-analyst",
+            "keyword-research-agent",
+            "competitor-monitor",
+            "schema-optimizer",
+            "local-seo-strategist"
+          ],
+          "tools_needed": [],
+          "approval_routing": [
+            "outbound actions",
+            "spend",
+            "publishing",
+            "deployments"
+          ],
+          "success_criteria": "Operator-defined success criteria; refine in mission brief.",
+          "objective": "SEO mission: Capital Upfitters to improve bedliner pages.",
+          "starting_prompt": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+          "room": {
+            "name": "SEO MISSION ROOM",
+            "path": "missions/seo-mission-8eb6/room",
+            "type": "persistent_ai_operational_collaboration"
+          },
+          "memory_context": "missions/seo-mission-8eb6/memory",
+          "workflows": [],
+          "task_graph": "missions/seo-mission-8eb6/tasks/task-graph.json",
+          "reporting": {
+            "cadence": "on_change_and_daily_when_active",
+            "reports_path": "missions/seo-mission-8eb6/room/reports",
+            "executive_summary_required": true
+          },
+          "logs_path": "missions/seo-mission-8eb6/room/logs/events.jsonl",
+          "created_at": "2026-05-19T05:33:16.234Z",
+          "updated_at": "2026-05-19T05:33:16.234Z",
+          "deleted_at": null
+        },
+        "tasks": [
+          {
+            "id": "TASK-ffffc451",
+            "title": "Audit current bedliner/service page opportunity",
+            "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+            "status": "queued",
+            "priority": "high",
+            "assigned_agent": "seo-analyst",
+            "assigned_to": "seo-analyst",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "jeff"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:33:16.236Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:33:16.236Z",
+            "updated_at": "2026-05-19T05:33:16.236Z"
+          },
+          {
+            "id": "TASK-1691d2e2",
+            "title": "Build keyword map",
+            "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "keyword-research-agent",
+            "assigned_to": "keyword-research-agent",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "jeff"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:33:16.237Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:33:16.237Z",
+            "updated_at": "2026-05-19T05:33:16.237Z"
+          },
+          {
+            "id": "TASK-4c582efe",
+            "title": "Compare top competitors",
+            "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "competitor-monitor",
+            "assigned_to": "competitor-monitor",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "jeff"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:33:16.238Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:33:16.238Z",
+            "updated_at": "2026-05-19T05:33:16.238Z"
+          },
+          {
+            "id": "TASK-544df70f",
+            "title": "Draft page/content recommendations",
+            "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "schema-optimizer",
+            "assigned_to": "schema-optimizer",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "jeff"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:33:16.238Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:33:16.238Z",
+            "updated_at": "2026-05-19T05:33:16.238Z"
+          }
+        ],
+        "output": {
+          "id": "OUT-e3ce8b31",
+          "title": "Mission kickoff: SEO Mission",
+          "type": "markdown",
+          "mission": "seo-mission-8eb6",
+          "task_id": "TASK-ffffc451",
+          "agent": "jeff",
+          "status": "draft",
+          "content": "Command received: Create an SEO mission for Capital Upfitters to improve bedliner pages.\n\nMission created for capital-upfitters.\n\nInitial tasks:\n- Audit current bedliner/service page opportunity → seo-analyst\n- Build keyword map → keyword-research-agent\n- Compare top competitors → competitor-monitor\n- Draft page/content recommendations → schema-optimizer\n\nNext action: review mission brief and run first task.",
+          "preview": "Command received: Create an SEO mission for Capital Upfitters to improve bedliner pages.\n\nMission created for capital-upfitters.\n\nInitial tasks:\n- Audit current bedliner/service page opportunity → seo-analyst\n- Build keyword map → keyword-research-agent\n- Compare top competitors → competitor-monitor",
+          "created_at": "2026-05-19T05:33:16.239Z",
+          "updated_at": "2026-05-19T05:33:16.239Z",
+          "approved_at": null,
+          "exported": false
+        }
+      }
+    },
+    {
+      "id": "CMD-6392a490",
+      "text": "Add competitor comparison for LINE-X and Rhino Linings.",
+      "division": "capital-upfitters",
+      "mission": "seo-mission-51df",
+      "status": "completed",
+      "created_at": "2026-05-19T05:23:06.574Z",
+      "result": {
+        "kind": "task_created",
+        "task": {
+          "id": "TASK-2a3c40b2",
+          "title": "Add competitor comparison for LINE-X and Rhino Linings.",
+          "description": "Add competitor comparison for LINE-X and Rhino Linings.",
+          "status": "queued",
+          "priority": "medium",
+          "assigned_agent": "competitor-research-agent",
+          "assigned_to": "competitor-research-agent",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T05:23:06.574Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:23:06.574Z",
+          "updated_at": "2026-05-19T05:23:06.574Z"
+        },
+        "output": {
+          "id": "OUT-78d91339",
+          "title": "Command output: Add competitor comparison for LINE-X and Rhino Linings.",
+          "type": "markdown",
+          "mission": "seo-mission-51df",
+          "task_id": "TASK-2a3c40b2",
+          "agent": "competitor-research-agent",
+          "status": "draft",
+          "content": "Command: Add competitor comparison for LINE-X and Rhino Linings.\n\nPersistent task created in mission seo-mission-51df.\nAssigned agent: competitor-research-agent.\nModel route: critical_reasoning.\n\nPlaceholder execution result: task is queued for AI/tool execution. The workflow state is real and persistent.",
+          "preview": "Command: Add competitor comparison for LINE-X and Rhino Linings.\n\nPersistent task created in mission seo-mission-51df.\nAssigned agent: competitor-research-agent.\nModel route: critical_reasoning.\n\nPlaceholder execution result: task is queued for AI/tool execution. The workflow state is real and persi",
+          "created_at": "2026-05-19T05:23:06.575Z",
+          "updated_at": "2026-05-19T05:23:06.575Z",
+          "approved_at": null,
+          "exported": false
+        }
+      }
+    },
+    {
+      "id": "CMD-3916707a",
+      "text": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+      "division": "capital-upfitters",
+      "mission": "seo-mission-51df",
+      "status": "completed",
+      "created_at": "2026-05-19T05:23:06.567Z",
+      "result": {
+        "kind": "mission_created",
+        "mission": {
+          "schema": "ivanko.mission.v3",
+          "id": "mission-seo-mission-51df",
+          "slug": "seo-mission-51df",
+          "name": "SEO Mission",
+          "type": "SEO",
+          "definition": "A long-running operational objective managed by AI agents.",
+          "division": "capital-upfitters",
+          "status": "Planning",
+          "priority": "medium",
+          "due_date": null,
+          "owner_agent": "jeff",
+          "assigned_agents": [
+            "seo-analyst",
+            "keyword-research-agent",
+            "competitor-monitor",
+            "schema-optimizer",
+            "local-seo-strategist"
+          ],
+          "tools_needed": [],
+          "approval_routing": [
+            "outbound actions",
+            "spend",
+            "publishing",
+            "deployments"
+          ],
+          "success_criteria": "Operator-defined success criteria; refine in mission brief.",
+          "objective": "SEO mission: Capital Upfitters to improve bedliner pages.",
+          "starting_prompt": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+          "room": {
+            "name": "SEO MISSION ROOM",
+            "path": "missions/seo-mission-51df/room",
+            "type": "persistent_ai_operational_collaboration"
+          },
+          "memory_context": "missions/seo-mission-51df/memory",
+          "workflows": [],
+          "task_graph": "missions/seo-mission-51df/tasks/task-graph.json",
+          "reporting": {
+            "cadence": "on_change_and_daily_when_active",
+            "reports_path": "missions/seo-mission-51df/room/reports",
+            "executive_summary_required": true
+          },
+          "logs_path": "missions/seo-mission-51df/room/logs/events.jsonl",
+          "created_at": "2026-05-19T05:23:06.568Z",
+          "updated_at": "2026-05-19T05:23:06.568Z",
+          "deleted_at": null
+        },
+        "tasks": [
+          {
+            "id": "TASK-24e3842b",
+            "title": "Audit current bedliner/service page opportunity",
+            "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+            "status": "queued",
+            "priority": "high",
+            "assigned_agent": "seo-analyst",
+            "assigned_to": "seo-analyst",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "jeff"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:23:06.569Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:23:06.569Z",
+            "updated_at": "2026-05-19T05:23:06.569Z"
+          },
+          {
+            "id": "TASK-cea64be5",
+            "title": "Build keyword map",
+            "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "keyword-research-agent",
+            "assigned_to": "keyword-research-agent",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "jeff"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:23:06.570Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:23:06.570Z",
+            "updated_at": "2026-05-19T05:23:06.570Z"
+          },
+          {
+            "id": "TASK-8dfda078",
+            "title": "Compare top competitors",
+            "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "competitor-monitor",
+            "assigned_to": "competitor-monitor",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "jeff"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:23:06.571Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:23:06.571Z",
+            "updated_at": "2026-05-19T05:23:06.571Z"
+          },
+          {
+            "id": "TASK-d52dd120",
+            "title": "Draft page/content recommendations",
+            "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+            "status": "queued",
+            "priority": "medium",
+            "assigned_agent": "schema-optimizer",
+            "assigned_to": "schema-optimizer",
+            "model_route": "critical_reasoning",
+            "model_id": "openai-codex/gpt-5.5",
+            "dependency_ids": [],
+            "retry_count": 0,
+            "escalation": {
+              "after_failed_attempts": 2,
+              "to": "jeff"
+            },
+            "output": null,
+            "logs": [
+              {
+                "timestamp": "2026-05-19T05:23:06.571Z",
+                "event": "task_created",
+                "by": "rick"
+              }
+            ],
+            "next_action": "Run or refine task",
+            "workflows": [],
+            "agent_actions": [],
+            "created_at": "2026-05-19T05:23:06.571Z",
+            "updated_at": "2026-05-19T05:23:06.571Z"
+          }
+        ],
+        "output": {
+          "id": "OUT-4f88b79d",
+          "title": "Mission kickoff: SEO Mission",
+          "type": "markdown",
+          "mission": "seo-mission-51df",
+          "task_id": "TASK-24e3842b",
+          "agent": "jeff",
+          "status": "draft",
+          "content": "Command received: Create an SEO mission for Capital Upfitters to improve bedliner pages.\n\nMission created for capital-upfitters.\n\nInitial tasks:\n- Audit current bedliner/service page opportunity → seo-analyst\n- Build keyword map → keyword-research-agent\n- Compare top competitors → competitor-monitor\n- Draft page/content recommendations → schema-optimizer\n\nNext action: review mission brief and run first task.",
+          "preview": "Command received: Create an SEO mission for Capital Upfitters to improve bedliner pages.\n\nMission created for capital-upfitters.\n\nInitial tasks:\n- Audit current bedliner/service page opportunity → seo-analyst\n- Build keyword map → keyword-research-agent\n- Compare top competitors → competitor-monitor",
+          "created_at": "2026-05-19T05:23:06.572Z",
+          "updated_at": "2026-05-19T05:23:06.572Z",
+          "approved_at": null,
+          "exported": false
+        }
+      }
+    }
+  ]
+}

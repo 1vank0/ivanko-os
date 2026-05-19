@@ -1,0 +1,72 @@
+{
+  "name": "failed-scrape-workflow",
+  "workflow_name": "failed-scrape-workflow",
+  "description": "Simulate scraping → timeout → retry → fail (should fail)",
+  "agent": "scraper",
+  "max_retries": 2,
+  "steps": [
+    {
+      "name": "scrape-start",
+      "step_name": "scrape-start",
+      "description": "Start web scraping job — target: competitor pricing page",
+      "action": "simulate",
+      "actor": "scraper-agent",
+      "action_name": "scrape_started",
+      "entity_type": "scrape_job",
+      "entity_id": "SCRAPE-2026-0513-001",
+      "details": "Starting scrape of https://www.competitor-upfitters.com/pricing",
+      "output": "Scrape job started"
+    },
+    {
+      "name": "target-response",
+      "step_name": "target-response",
+      "description": "Target server responds slowly — first chunk received",
+      "action": "sleep",
+      "duration": 2000,
+      "ms": 2000,
+      "output": "First chunk received (2s delay)"
+    },
+    {
+      "name": "connection-timeout",
+      "step_name": "connection-timeout",
+      "description": "Connection times out mid-stream",
+      "action": "fail",
+      "error_message": "ECONNRESET: read ETIMEDOUT — target server connection reset after 30s",
+      "output": "Scrape failed with timeout error"
+    },
+    {
+      "name": "retry-attempt-1",
+      "step_name": "retry-attempt-1",
+      "description": "First retry with longer timeout",
+      "action": "simulate",
+      "actor": "scraper-agent",
+      "action_name": "scrape_retry",
+      "entity_type": "scrape_job",
+      "entity_id": "SCRAPE-2026-0513-001",
+      "details": "Retry 1: increasing timeout to 60s, using rotating proxy",
+      "output": "Retry 1 started"
+    },
+    {
+      "name": "retry-timeout",
+      "step_name": "retry-timeout",
+      "description": "Retry also times out",
+      "action": "fail",
+      "error_message": "ECONNRESET: read ETIMEDOUT — retry also failed after 60s",
+      "output": "Retry 1 failed"
+    },
+    {
+      "name": "final-failure",
+      "step_name": "final-failure",
+      "description": "Max retries exceeded — job marked as failed",
+      "action": "simulate",
+      "actor": "engine",
+      "action_name": "scrape_failed",
+      "entity_type": "scrape_job",
+      "entity_id": "SCRAPE-2026-0513-001",
+      "queue": "automation_failures",
+      "queue_action": "enqueue",
+      "details": "SCRAPE-2026-0513-001: Max retries (2) exceeded. Target server unreachable. Job marked as failed.",
+      "output": "Scrape job failed after 2 retries — logged to automation_failures queue"
+    }
+  ]
+}

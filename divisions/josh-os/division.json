@@ -1,0 +1,33 @@
+{
+  "schema": "ivanko.division.v1",
+  "id": "josh-os",
+  "name": "JOSH OS",
+  "status": "planning",
+  "purpose": "Dedicated OS division for Josh operations",
+  "data_isolation": "strict",
+  "owner_agent": "rick",
+  "default_model": "openai-codex/gpt-5.5",
+  "permissions": {
+    "outbound_comms": "approval_required",
+    "pricing": "approval_required",
+    "spending": "approval_required",
+    "deployments": "approval_required",
+    "internal_tasks": "agent_allowed"
+  },
+  "memory_context": "divisions/josh-os/memory",
+  "analytics_context": "divisions/josh-os/analytics",
+  "mission_assignments": [],
+  "agent_routing": {
+    "primary": [
+      "rick"
+    ],
+    "specialists": []
+  },
+  "settings": {
+    "quiet_hours": true,
+    "approval_controlled_autonomy": true
+  },
+  "created_at": "2026-05-19T04:54:53.878Z",
+  "updated_at": "2026-05-19T04:54:53.878Z",
+  "deleted_at": null
+}

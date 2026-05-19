@@ -1,0 +1,55 @@
+{
+  "schema": "ivanko.mission.v2",
+  "id": "mission-social-media",
+  "slug": "social-media",
+  "name": "Social Media Operations",
+  "definition": "A long-running operational objective managed by AI agents.",
+  "division": "capital-upfitters",
+  "status": "Planning",
+  "owner_agent": "gary",
+  "assigned_agents": [
+    "content-strategist",
+    "instagram-specialist",
+    "facebook-ads-agent",
+    "trend-monitor",
+    "video-script-agent",
+    "engagement-analyst"
+  ],
+  "room": {
+    "name": "SOCIAL MEDIA LAB",
+    "path": "missions/social-media/room",
+    "type": "persistent_ai_operational_collaboration"
+  },
+  "objective": "Continuously generate and monitor approved social content ideas, campaigns, scripts, hashtags, and engagement intelligence.",
+  "memory_context": "missions/social-media/memory",
+  "workflows": [
+    "content-idea-generation",
+    "trend-monitoring",
+    "post-drafting",
+    "hashtag-generation",
+    "campaign-suggestion",
+    "engagement-monitoring",
+    "paid-ad-proposal"
+  ],
+  "approval_routing": [
+    "post publishing",
+    "ad spending",
+    "campaign launches"
+  ],
+  "kpis": {
+    "drafts_created": 0,
+    "campaigns_proposed": 0,
+    "engagement_reports": 0,
+    "approvals_requested": 0
+  },
+  "task_graph": "missions/social-media/tasks/task-graph.json",
+  "reporting": {
+    "cadence": "daily_when_active",
+    "reports_path": "missions/social-media/room/reports",
+    "executive_summary_required": true
+  },
+  "logs_path": "missions/social-media/room/logs/events.jsonl",
+  "created_at": "2026-05-19T04:54:53.878Z",
+  "updated_at": "2026-05-19T04:54:53.878Z",
+  "deleted_at": null
+}

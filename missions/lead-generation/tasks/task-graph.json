@@ -1,0 +1,74 @@
+{
+  "schema": "ivanko.task_graph.v1",
+  "mission_id": "mission-lead-generation",
+  "mission_slug": "lead-generation",
+  "objectives": [
+    {
+      "id": "OBJ-LG-001",
+      "title": "Build fleet prospect categories",
+      "status": "Planning",
+      "owner_agent": "fleet-outreach-agent",
+      "order": 1,
+      "dependencies": [],
+      "tasks": [
+        {
+          "id": "TASK-LG-001",
+          "title": "Build fleet prospect categories",
+          "status": "open",
+          "assigned_to": "fleet-outreach-agent",
+          "priority": "high",
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "alex"
+          },
+          "workflows": [
+            "prospect-list-building",
+            "qualification"
+          ],
+          "agent_actions": [],
+          "created_at": "2026-05-19T04:54:53.878Z",
+          "updated_at": "2026-05-19T04:54:53.878Z"
+        }
+      ]
+    },
+    {
+      "id": "OBJ-LG-002",
+      "title": "Draft approval-controlled outreach sequence",
+      "status": "Planning",
+      "owner_agent": "offer-strategist",
+      "order": 2,
+      "dependencies": [
+        "OBJ-LG-001"
+      ],
+      "tasks": [
+        {
+          "id": "TASK-LG-002",
+          "title": "Draft approval-controlled outreach sequence",
+          "status": "open",
+          "assigned_to": "offer-strategist",
+          "priority": "medium",
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "alex"
+          },
+          "workflows": [
+            "prospect-list-building",
+            "qualification"
+          ],
+          "agent_actions": [],
+          "created_at": "2026-05-19T04:54:53.878Z",
+          "updated_at": "2026-05-19T04:54:53.878Z"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "total_objectives": 2,
+    "open_tasks": 2,
+    "completed_tasks": 0,
+    "blocked_tasks": 0
+  },
+  "updated_at": "2026-05-19T04:54:53.878Z"
+}

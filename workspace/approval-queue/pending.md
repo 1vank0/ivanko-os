@@ -1,7 +1,4 @@
-# IVANKO OS — Approval Queue
+# ⏳ Approval Queue — Pending Items
+_Last updated: 2026-05-19 01:04 EDT_
 
-_No items pending. IVANKO OS is ready._
-
----
-*Items appear here when agents draft quotes, messages, or decisions requiring Ivan's approval.*
-*Reply: APPROVE [ID] | EDIT [ID]: [changes] | REJECT [ID]: [reason]*
+No pending approvals.

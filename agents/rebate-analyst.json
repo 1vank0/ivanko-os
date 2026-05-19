@@ -1,0 +1,17 @@
+{
+  "id": "agent-rebate-analyst",
+  "name": "Rebate Analyst",
+  "role": "Rebate Matching & Margin Optimization",
+  "department": "quoting",
+  "model": "deepseek/deepseek-v4-flash",
+  "approval_level": 3,
+  "permissions": ["read:rebates", "read:quotes", "read:dealer_accounts", "write:rebate_claims"],
+  "tools": ["rebate_matcher", "dealer_lookup", "margin_calculator", "program_scanner"],
+  "memory": ["rebate_history", "dealer_relations", "program_dates"],
+  "workflow_access": ["rebate_matching", "margin_optimization", "vendor_approval"],
+  "success_metrics": ["rebate_claims_per_quote", "margin_improvement", "claim_success_rate"],
+  "fallback_behavior": "retry -> escalate_alex -> escalate_ivan",
+  "status": "offline",
+  "current_task": null,
+  "last_heartbeat": null
+}

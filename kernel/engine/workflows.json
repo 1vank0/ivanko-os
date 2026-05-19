@@ -1,0 +1,35 @@
+{
+  "lead": {
+    "name": "Lead Lifecycle",
+    "states": ["new", "qualified", "quoted", "approved", "scheduled", "in_progress", "completed", "followed_up"],
+    "transitions": {
+      "new": ["qualified", "rejected"],
+      "qualified": ["quoted", "rejected"],
+      "quoted": ["approved", "rejected"],
+      "approved": ["scheduled"],
+      "scheduled": ["in_progress"],
+      "in_progress": ["completed"],
+      "completed": ["followed_up"],
+      "followed_up": ["review_requested", "closed"]
+    }
+  },
+  "job": {
+    "name": "Job Lifecycle",
+    "states": ["pending", "scheduled", "in_progress", "qc_check", "complete", "billed"],
+    "transitions": {
+      "pending": ["scheduled", "cancelled"],
+      "scheduled": ["in_progress"],
+      "in_progress": ["qc_check"],
+      "qc_check": ["complete"],
+      "complete": ["billed"]
+    }
+  },
+  "approval": {
+    "name": "Approval Lifecycle",
+    "states": ["pending", "approved", "rejected", "revised", "escalated"],
+    "transitions": {
+      "pending": ["approved", "rejected", "revised", "escalated"],
+      "revised": ["approved", "rejected", "escalated"]
+    }
+  }
+}

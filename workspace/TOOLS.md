@@ -1,4 +1,4 @@
-# IVANKO OS — Tools, Conventions & Data Model v2.0
+# IVANKO OS — Tools, Conventions & Data Model v2.1
 
 ## Signal System (Telegram)
 | Signal | Meaning | Ivan Must Act? |
@@ -7,7 +7,7 @@
 | 🟡 | ATTENTION — today | Yes — within hours |
 | 🟢 | COMPLETE — task done | No |
 | 📋 | BRIEFING — informational | No — review when ready |
-| 🔧 | ACTION TAKEN — IVAN acted autonomously | No — log review |
+| 🔧 | ACTION TAKEN — acted autonomously | No — log review |
 | ⏳ | APPROVAL NEEDED — waiting in queue | Yes — check Approval Center |
 
 ---
@@ -105,6 +105,8 @@ Every agent output must include:
 AGENT: [Agent Name]
 ACTION: [What was done / drafted]
 ENTITY: [Type + ID]
+4C: CONDITION=[current state] CAUSE=[root cause] CORRECTION=[plan/fix] CONFIRMATION=[verified?]
+SKILL: [Skill used / Skill needed but missing → asked Ivan]
 DRAFT OUTPUT: [The actual content — quote, message, research, etc.]
 ASSUMPTIONS: [What was assumed — must be listed]
 CONFIDENCE: [HIGH / MEDIUM / LOW]
@@ -164,17 +166,12 @@ Options:
 
 ---
 
-## Tool Suite
+## Skill Trigger Reference (Shortcut Table)
 
-### Core (Always Active)
-- `bash` — shell commands, scripts
-- `read_file` / `write_file` — workspace file operations
-- `memory_search` — semantic search over all memory
-- `memory_get` — read specific file/date
+Not a binding list — skills are resolved at runtime by the agent. These are the common triggers:
 
-### Skills (Loaded Per Task)
-| Skill | Trigger |
-|-------|---------|
+| Skill File | When Loaded |
+|------------|-------------|
 | `intake-agent` | "lead", "new inquiry", "form submission" |
 | `estimator-agent` | "quote", "estimate", "price this" |
 | `approval-center` | "approve", "pending", "what needs review" |

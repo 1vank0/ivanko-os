@@ -1,0 +1,29 @@
+{
+  "approvals": [
+    {
+      "id": "APPROVAL-001",
+      "type": "quote",
+      "entity": "Q-001",
+      "summary": "Approve quote for Lead-001",
+      "tier": 5,
+      "decision": "revised",
+      "created_at": "2026-05-13T01:00:00-04:00",
+      "decided_at": "2026-05-13T05:16:58.490Z",
+      "decided_by": "ivan",
+      "notes": "Adjusted line items",
+      "revision": "Reduce labor by 2 hours"
+    },
+    {
+      "id": "aprv_2",
+      "type": "activate_agent",
+      "summary": "Activate Alex \u2014 Revenue Agent",
+      "detail": "3 quotes pending >48h. Alex can analyze conversion patterns and recommend pricing adjustments. Requested by Jeff.",
+      "submittedBy": "Jeff",
+      "tier": 5,
+      "risk": "low",
+      "decision": "rejected",
+      "decided_at": "2026-05-13T21:06:15.165Z",
+      "decided_by": "ivan"
+    }
+  ]
+}

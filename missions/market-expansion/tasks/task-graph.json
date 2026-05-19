@@ -1,0 +1,43 @@
+{
+  "schema": "ivanko.task_graph.v1",
+  "mission_id": "mission-market-expansion",
+  "mission_slug": "market-expansion",
+  "objectives": [
+    {
+      "id": "OBJ-ME-001",
+      "title": "Rank first three expansion markets",
+      "status": "Planning",
+      "owner_agent": "market-research-agent",
+      "order": 1,
+      "dependencies": [],
+      "tasks": [
+        {
+          "id": "TASK-ME-001",
+          "title": "Rank first three expansion markets",
+          "status": "open",
+          "assigned_to": "market-research-agent",
+          "priority": "high",
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "alex"
+          },
+          "workflows": [
+            "market-analysis",
+            "competitor-research"
+          ],
+          "agent_actions": [],
+          "created_at": "2026-05-19T04:54:53.878Z",
+          "updated_at": "2026-05-19T04:54:53.878Z"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "total_objectives": 1,
+    "open_tasks": 1,
+    "completed_tasks": 0,
+    "blocked_tasks": 0
+  },
+  "updated_at": "2026-05-19T04:54:53.878Z"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "SEO Page Generation Approval",
+  "slug": "cu-seo-content",
+  "business_id": "a0000000-0000-0000-0000-000000000002",
+  "description": "Generate SEO-optimized content pages for capitalupfitters.com",
+  "trigger_event": "seo_content_requested",
+  "status": "active",
+  "version": 1,
+  "definition": [
+    {
+      "name": "Scrape Competitors + Keywords",
+      "agent": "ray",
+      "action": "seo_research",
+      "timeout_ms": 45000,
+      "retry_count": 3,
+      "approval_required": false,
+      "description": "ray scrapes top competitors, extracts keywords, structures content brief"
+    },
+    {
+      "name": "Draft SEO Content",
+      "agent": "gary",
+      "action": "draft_content",
+      "timeout_ms": 60000,
+      "retry_count": 2,
+      "approval_required": false,
+      "description": "gary writes SEO-optimized page content from brief"
+    },
+    {
+      "name": "Check Brand Consistency",
+      "agent": "steve",
+      "action": "brand_check",
+      "timeout_ms": 15000,
+      "retry_count": 1,
+      "approval_required": false,
+      "description": "steve validates content matches brand guidelines"
+    },
+    {
+      "name": "Submit to Approval Center",
+      "agent": "approval-center",
+      "action": "submit",
+      "timeout_ms": 5000,
+      "retry_count": 0,
+      "approval_required": true,
+      "description": "Full page draft with SEO data submitted to ivan"
+    },
+    {
+      "name": "Publish to Website",
+      "agent": "musk",
+      "action": "deploy",
+      "timeout_ms": 30000,
+      "retry_count": 2,
+      "approval_required": false,
+      "description": "On approval: generate static page and deploy via Vercel"
+    }
+  ]
+}

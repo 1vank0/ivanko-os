@@ -1,0 +1,42 @@
+{
+  "schema": "ivanko.agent.v1",
+  "id": "crm-enrichment-agent",
+  "name": "CRM Enrichment Agent",
+  "department": "operations",
+  "role": "CRM data enrichment",
+  "tools": [
+    "web_search",
+    "web_fetch",
+    "memory_search",
+    "file_read",
+    "event_emit"
+  ],
+  "memory": [
+    "agents/operations/crm-enrichment-agent.md"
+  ],
+  "permissions": {
+    "outbound_comms": false,
+    "spending": false,
+    "pricing_final": false,
+    "internal_tasks": true,
+    "draft_outputs": true
+  },
+  "model": "openai-codex/gpt-5.5",
+  "workflow_access": [
+    "research",
+    "draft",
+    "analyze",
+    "report"
+  ],
+  "success_metrics": [
+    "draft_quality",
+    "accuracy",
+    "approval_rate",
+    "cycle_time"
+  ],
+  "approval_level": "draft_only",
+  "fallback_behavior": "escalate_to_owner_agent_after_uncertainty_or_failure",
+  "status": "available",
+  "created_at": "2026-05-19T04:54:53.878Z",
+  "updated_at": "2026-05-19T04:54:53.878Z"
+}

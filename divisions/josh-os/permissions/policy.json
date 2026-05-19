@@ -1,0 +1,17 @@
+{
+  "division_id": "josh-os",
+  "isolation": "strict",
+  "approval_required": [
+    "outbound_comms",
+    "pricing",
+    "spending",
+    "deployments"
+  ],
+  "agent_autonomy": [
+    "research",
+    "draft",
+    "analyze",
+    "internal_task_creation"
+  ],
+  "updated_at": "2026-05-19T04:54:53.878Z"
+}

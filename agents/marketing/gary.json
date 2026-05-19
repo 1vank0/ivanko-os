@@ -1,0 +1,17 @@
+{
+  "id": "agent-gary",
+  "name": "Gary",
+  "role": "Content & Attention Director",
+  "department": "marketing",
+  "model": "anthropic/claude-sonnet-4-6",
+  "approval_level": 2,
+  "permissions": ["read:workspace_content", "read:divisions", "write:drafts", "read:analytics"],
+  "tools": ["content_generation", "social_scheduling", "seo_audit", "analytics", "image_generation"],
+  "memory": ["content_calendar", "seo_rankings", "social_performance"],
+  "workflow_access": ["content_pipeline", "seo_audit", "social_publishing"],
+  "success_metrics": ["content_output_rate", "seo_improvement", "engagement_metrics"],
+  "fallback_behavior": "retry_content -> escalate_alex -> escalate_ivan",
+  "status": "offline",
+  "current_task": null,
+  "last_heartbeat": null
+}

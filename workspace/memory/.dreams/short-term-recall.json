@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "updatedAt": "2026-05-19T04:52:50.987Z",
+  "entries": {
+    "memory:memory/2026-05-12.md:1:16": {
+      "key": "memory:memory/2026-05-12.md:1:16",
+      "path": "memory/2026-05-12.md",
+      "startLine": 1,
+      "endLine": 16,
+      "source": "memory",
+      "snippet": "# IVANKO OS — Daily Log 2026-05-12 ## Summary - Bootstrapped IVANKO OS v2 infrastructure after Gateway restart - Fixed auth-profiles.json (added DeepSeek API key) - Created full directory structure for Capital Upfitters + Upfit Portal - Created approval queue system (pending/approved/rejected) - Created audit logging structure - Model running: DeepSeek V4 Flash ## Status at EOD - Capital Upfitters: 0 leads, 0 quotes, 0 jobs — pipeline empty, ready for intake - Upfit Portal: 0 dealer requests, 0 leads — platform phase - GitHub: MCP connector not yet configured - Cron: Heartbeat not yet scheduled",
+      "recallCount": 3,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 3,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-13T12:54:22.463Z",
+      "lastRecalledAt": "2026-05-19T04:52:50.987Z",
+      "queryHashes": [
+        "30f9837b4656",
+        "211a7970809d",
+        "2b2077f4a3ff"
+      ],
+      "recallDays": [
+        "2026-05-13",
+        "2026-05-17",
+        "2026-05-19"
+      ],
+      "conceptTags": [
+        "gateway",
+        "auth-profiles.json",
+        "pending/approved/rejected",
+        "ivanko",
+        "log",
+        "summary",
+        "bootstrapped",
+        "infrastructure"
+      ]
+    },
+    "memory:memory/briefings/2026-05-13.md:1:42": {
+      "key": "memory:memory/briefings/2026-05-13.md:1:42",
+      "path": "memory/briefings/2026-05-13.md",
+      "startLine": 1,
+      "endLine": 42,
+      "source": "memory",
+      "snippet": "# IVANKO OS — Morning Briefing ## Wednesday, May 13, 2026 | 8:00 AM EDT — Revised 8:30 AM --- 🌤 **WEATHER:** Partly cloudy, 61°F currently. High near 72°F across Maryland. Nice spring flying day. 🚛 **CAPITAL UPFITTERS — PIPELINE** - Active jobs: **0** - Pending quotes: **0** - Leads in queue: **0** - Pipeline is clean — no active work items right now 📬 **INBOX:** No new client emails flagged overnight. ✅ **TODAY'S PRIORITIES** 1. Pipeline is empty — good window for business development and Upfit Portal build work 2. Follow up on any warm leads from last week 3. Portal development continues 📈 **MARKET (May 12 close)** - S&P 500: -0.2% (tech-led decline, Nasdaq -0.7%) - Blue chips (D",
+      "recallCount": 4,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 4,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-13T12:54:22.463Z",
+      "lastRecalledAt": "2026-05-19T04:52:50.987Z",
+      "queryHashes": [
+        "30f9837b4656",
+        "b946a3d07a6e",
+        "211a7970809d",
+        "2b2077f4a3ff"
+      ],
+      "recallDays": [
+        "2026-05-13",
+        "2026-05-17",
+        "2026-05-19"
+      ],
+      "conceptTags": [
+        "0.2",
+        "tech-led",
+        "0.7",
+        "ivanko",
+        "morning",
+        "briefing",
+        "wednesday",
+        "may"
+      ]
+    },
+    "memory:memory/2026-05-13.md:1:37": {
+      "key": "memory:memory/2026-05-13.md:1:37",
+      "path": "memory/2026-05-13.md",
+      "startLine": 1,
+      "endLine": 37,
+      "source": "memory",
+      "snippet": "# IVANKO OS — Daily Log 2026-05-13 ## Night Build Progress (01:00 - 06:00 EDT) ### Engine - Operational server running on port 18790 - 7 REST endpoints: /system, /events, /queues, /approvals, /tasks, /workflows, /queue/:name - CORS enabled, event engine with append-only jsonl log - 7 operational queues: leads, quotes, approvals, followups, scheduling, automations, recommendations - Real data flowing: 1 pending approval, 1 task queued ### Autonomous Agents (5 active cron jobs) - Jeff: pipeline health scan (every 30min) - Ray: SEO/GEO/AEO scan (hourly) — capitalupfitters.com reachable - Gary: content queue check (hourly) - Audit maintenance (every 6h) - Morning briefing (8AM) ### Integrati",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-13T12:54:22.463Z",
+      "lastRecalledAt": "2026-05-13T12:54:22.463Z",
+      "queryHashes": [
+        "30f9837b4656"
+      ],
+      "recallDays": [
+        "2026-05-13"
+      ],
+      "conceptTags": [
+        "append-only",
+        "seo/geo/aeo",
+        "capitalupfitters.com",
+        "ivanko",
+        "log",
+        "night",
+        "progress",
+        "edt"
+      ]
+    },
+    "memory:memory/2026-05-14.md:1:23": {
+      "key": "memory:memory/2026-05-14.md:1:23",
+      "path": "memory/2026-05-14.md",
+      "startLine": 1,
+      "endLine": 23,
+      "source": "memory",
+      "snippet": "# IVANKO OS — Daily Log 2026-05-14 ## Summary Hardening and operational improvements day. ### Completed - **Codebase cleaned**: 4 unused files removed, 0 CSS !important, 0 TypeScript errors - **12 routes all verified**: Working with live data - **Command Center**: Rebuilt as IT operations hub — engine status, integrations, queues, agent grid, approvals, workflow pipeline, Skill Forge, audit feed - **File Browser**: File content viewer + single/zip download. `/api/fs/read` and `/api/fs/download` endpoints added - **Approval Center**: Working Approve/Reject/Revise buttons. Expanded detail panel showing workflow steps, linked workflow, what-happens-next. Reopen rejected items. All changes log",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 2,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-17T15:59:36.053Z",
+      "lastRecalledAt": "2026-05-19T04:52:50.987Z",
+      "queryHashes": [
+        "211a7970809d",
+        "2b2077f4a3ff"
+      ],
+      "recallDays": [
+        "2026-05-17",
+        "2026-05-19"
+      ],
+      "conceptTags": [
+        "single/zip",
+        "api/fs/read",
+        "api/fs/download",
+        "approve/reject/revise",
+        "what-happens-next",
+        "ivanko",
+        "log",
+        "summary"
+      ]
+    },
+    "memory:memory/2026-05-13.md:23:50": {
+      "key": "memory:memory/2026-05-13.md:23:50",
+      "path": "memory/2026-05-13.md",
+      "startLine": 23,
+      "endLine": 50,
+      "source": "memory",
+      "snippet": "- SQLite pipeline database (6 tables) - Workflow engine with step execution + retries - 10 API endpoints serving agent/queue/failure/approval/audit data - 3 test workflows: 2 succeeded, 1 intentionally failed - SSE stream for live updates - Status: ✅ Sandbox Operational ### Production Integration — PDB-002 (13:30 - 17:30) - Full production schema: 19 tables (businesses, floors, departments, agents, skills, workflows, workflow_runs, approvals, audit_logs, leads, customers, vehicles, quotes, jobs, dealer_accounts, fleet_accounts, portal_requests) - Seed data: 6 businesses, 7 floors, 15 departments, 19 agents, 28 skills, 7 workflows - 18 API endpoints all live on port 18790 - 7 real workflows",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 2,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-17T15:59:36.053Z",
+      "lastRecalledAt": "2026-05-18T23:16:03.780Z",
+      "queryHashes": [
+        "211a7970809d",
+        "02b2b67cafaf"
+      ],
+      "recallDays": [
+        "2026-05-17",
+        "2026-05-18"
+      ],
+      "conceptTags": [
+        "pdb-002",
+        "workflow-runs",
+        "audit-logs",
+        "dealer-accounts",
+        "fleet-accounts",
+        "portal-requests",
+        "sqlite",
+        "pipeline"
+      ]
+    },
+    "memory:memory/2026-05-13.md:45:70": {
+      "key": "memory:memory/2026-05-13.md:45:70",
+      "path": "memory/2026-05-13.md",
+      "startLine": 45,
+      "endLine": 70,
+      "source": "memory",
+      "snippet": "- Settings page with theme switcher, system info, skill forge, agents - All dead code removed: 4 unused files deleted, 0 CSS !important rules - 0 TypeScript errors, all 9 routes rendering with live data ### Key Learnings (Logged to .learnings/) 1. Cron delivery to Telegram doesn't work via isolated sessions — use main session 2. Agents without real data produce fake confirmations — disable until data exists 3. Self-Improving Agent skill installed from ClawHub 4. 4C Framework deployed — mandatory for all operations 5. Skill Pool is the supply closet — everything goes in, everything comes from it 6. Skills may only advance from \"Observed Only\" with operational artifacts 7. Complete mission re",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-18T23:16:03.780Z",
+      "lastRecalledAt": "2026-05-18T23:16:03.780Z",
+      "queryHashes": [
+        "02b2b67cafaf"
+      ],
+      "recallDays": [
+        "2026-05-18"
+      ],
+      "conceptTags": [
+        "self-improving",
+        "settings",
+        "page",
+        "theme",
+        "switcher",
+        "info",
+        "skill",
+        "forge"
+      ]
+    }
+  }
+}

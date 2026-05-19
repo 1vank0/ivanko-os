@@ -1,0 +1,47 @@
+{
+  "name": "Failed Vendor Lookup Retry",
+  "slug": "cu-vendor-retry",
+  "business_id": "a0000000-0000-0000-0000-000000000002",
+  "description": "Handle failed vendor lookups with automatic retry and escalation",
+  "trigger_event": "vendor_lookup_failed",
+  "status": "active",
+  "version": 1,
+  "definition": [
+    {
+      "name": "Log Failure",
+      "agent": "vendor",
+      "action": "log_failure",
+      "timeout_ms": 5000,
+      "retry_count": 0,
+      "approval_required": false,
+      "description": "Record the failed lookup with error details and timestamp"
+    },
+    {
+      "name": "Retry with Alternate Supplier",
+      "agent": "vendor",
+      "action": "retry_alternate",
+      "timeout_ms": 30000,
+      "retry_count": 3,
+      "approval_required": false,
+      "description": "Query alternate supplier/part number for same spec"
+    },
+    {
+      "name": "If Alternate Succeeds: Log + Continue",
+      "agent": "vendor",
+      "action": "log_success",
+      "timeout_ms": 5000,
+      "retry_count": 0,
+      "approval_required": false,
+      "description": "Successful alternate vendor logged, job continues"
+    },
+    {
+      "name": "If All Fail: Escalate to Ivan",
+      "agent": "approval-center",
+      "action": "escalate",
+      "timeout_ms": 5000,
+      "retry_count": 0,
+      "approval_required": true,
+      "description": "All retries exhausted — ivan provides manual vendor or approves exception"
+    }
+  ]
+}

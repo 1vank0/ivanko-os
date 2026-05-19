@@ -1,0 +1,9 @@
+{
+  "new_leads": { "filter": { "type": "lead_created", "status": "new" }, "label": "New Leads" },
+  "pending_quotes": { "filter": { "type": "quote_drafted" }, "label": "Pending Quotes" },
+  "approvals": { "filter": { "tier": 5, "decision": null }, "label": "Approval Queue" },
+  "overdue_followups": { "filter": { "type": "followup_overdue" }, "label": "Missed Follow-Ups" },
+  "scheduling_conflicts": { "filter": { "type": "scheduling_conflict" }, "label": "Scheduling Conflicts" },
+  "automation_failures": { "filter": { "type": "automation_failed" }, "label": "Automation Failures" },
+  "recommendations": { "filter": { "type": "recommendation" }, "label": "AI Recommendations" }
+}

@@ -1,0 +1,12 @@
+{
+  "division_id": "capital-upfitters",
+  "metrics": {
+    "customers": 0,
+    "active_missions": 0,
+    "open_tasks": 0,
+    "pending_approvals": 0,
+    "active_workflows": 0
+  },
+  "source": "live_filesystem_counts",
+  "updated_at": "2026-05-19T04:54:53.878Z"
+}

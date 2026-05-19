@@ -1,0 +1,43 @@
+{
+  "schema": "ivanko.division.v1",
+  "id": "ventures",
+  "name": "Ventures",
+  "status": "active",
+  "purpose": "New venture research and launch pipeline",
+  "data_isolation": "strict",
+  "owner_agent": "rick",
+  "default_model": "openai-codex/gpt-5.5",
+  "permissions": {
+    "outbound_comms": "approval_required",
+    "pricing": "approval_required",
+    "spending": "approval_required",
+    "deployments": "approval_required",
+    "internal_tasks": "agent_allowed"
+  },
+  "memory_context": "divisions/ventures/memory",
+  "analytics_context": "divisions/ventures/analytics",
+  "mission_assignments": [
+    "new-venture-builder"
+  ],
+  "agent_routing": {
+    "primary": [
+      "rick"
+    ],
+    "specialists": [
+      "venture-research-agent",
+      "local-market-analyst",
+      "brand-strategist",
+      "web-architect",
+      "ads-opportunity-agent",
+      "licensing-research-agent",
+      "operations-planner"
+    ]
+  },
+  "settings": {
+    "quiet_hours": true,
+    "approval_controlled_autonomy": true
+  },
+  "created_at": "2026-05-19T04:54:53.878Z",
+  "updated_at": "2026-05-19T04:54:53.878Z",
+  "deleted_at": null
+}

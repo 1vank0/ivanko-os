@@ -1,0 +1,144 @@
+{
+  "schema": "ivanko.task_graph.v1",
+  "mission_id": "mission-seo-mission-4a2d",
+  "mission_slug": "seo-mission-4a2d",
+  "objectives": [
+    {
+      "id": "OBJ-bb6502cd",
+      "title": "SEO mission: Capital Upfitters to improve bedliner pages.",
+      "status": "planning",
+      "owner_agent": "jeff",
+      "order": 1,
+      "dependencies": [],
+      "tasks": [
+        {
+          "id": "TASK-247edefc",
+          "title": "Audit current bedliner/service page opportunity",
+          "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+          "status": "queued",
+          "priority": "high",
+          "assigned_agent": "seo-analyst",
+          "assigned_to": "seo-analyst",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T05:22:57.076Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:22:57.076Z",
+          "updated_at": "2026-05-19T05:22:57.076Z"
+        },
+        {
+          "id": "TASK-a1068248",
+          "title": "Build keyword map",
+          "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+          "status": "queued",
+          "priority": "medium",
+          "assigned_agent": "keyword-research-agent",
+          "assigned_to": "keyword-research-agent",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T05:22:57.078Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:22:57.078Z",
+          "updated_at": "2026-05-19T05:22:57.078Z"
+        },
+        {
+          "id": "TASK-2a5e3b26",
+          "title": "Compare top competitors",
+          "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+          "status": "queued",
+          "priority": "medium",
+          "assigned_agent": "competitor-monitor",
+          "assigned_to": "competitor-monitor",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T05:22:57.079Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:22:57.079Z",
+          "updated_at": "2026-05-19T05:22:57.079Z"
+        },
+        {
+          "id": "TASK-3e8e24a8",
+          "title": "Draft page/content recommendations",
+          "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+          "status": "queued",
+          "priority": "medium",
+          "assigned_agent": "schema-optimizer",
+          "assigned_to": "schema-optimizer",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T05:22:57.080Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:22:57.080Z",
+          "updated_at": "2026-05-19T05:22:57.080Z"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "total_objectives": 1,
+    "open_tasks": 4,
+    "completed_tasks": 0,
+    "blocked_tasks": 0
+  },
+  "updated_at": "2026-05-19T05:22:57.080Z"
+}

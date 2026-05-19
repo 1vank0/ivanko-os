@@ -1,0 +1,101 @@
+{
+  "approvals": [
+    {
+      "id": "APPROVAL-001",
+      "type": "quote",
+      "entity": "Q-001",
+      "summary": "Approve quote for Lead-001",
+      "tier": 5,
+      "decision": "revised",
+      "created_at": "2026-05-13T01:00:00-04:00",
+      "decided_at": "2026-05-13T05:16:58.490Z",
+      "decided_by": "ivan",
+      "notes": "Adjusted line items",
+      "revision": "Reduce labor by 2 hours"
+    },
+    {
+      "id": "aprv_2",
+      "type": "activate_agent",
+      "summary": "Activate Alex — Revenue Agent",
+      "detail": "3 quotes pending >48h. Alex can analyze conversion patterns and recommend pricing adjustments. Requested by Jeff.",
+      "submittedBy": "Jeff",
+      "tier": 5,
+      "risk": "low",
+      "decision": "rejected",
+      "decided_at": "2026-05-13T21:06:15.165Z",
+      "decided_by": "ivan"
+    },
+    {
+      "id": "APR-cf179f3d",
+      "type": "quote",
+      "status": "pending",
+      "summary": "Quote for ACME Fleet Services: shelving, ladder_racks, wraps_graphics — $4969",
+      "detail": "Lead: Mike Johnson (mike@acmefleet.com) / (301) 555-0142\nServices: shelving, ladder_racks, wraps_graphics\nSubtotal: $4688\nMargin: 42%\nTotal: $4969\nVehicle: 2024 Ford Transit 350 1FTBW3XG0RKA12345",
+      "risk": "medium",
+      "submitted_by": "intake-agent",
+      "created_at": "2026-05-19T00:28:57.113Z",
+      "quote_id": "cf179f3d-a00f-442b-8446-206a6f191b3d",
+      "lead_id": "edd0e4af-ea88-41a3-ad8a-b8364d29ecee"
+    },
+    {
+      "id": "APR-7e0ddf55",
+      "type": "quote",
+      "status": "pending",
+      "summary": "Quote for Montgomery County Gov: partitions, lighting, cargo_management — $3048",
+      "detail": "Lead: Sarah Miller / (240) 555-8912\nServices: partitions, lighting, cargo_management\nSubtotal: $2875\nMargin: 42%\nTotal: $3048",
+      "risk": "medium",
+      "submitted_by": "intake-agent",
+      "created_at": "2026-05-19T00:31:47.152Z",
+      "quote_id": "7e0ddf55-5b5c-4b35-b04a-7e2cf7a64f5d",
+      "lead_id": "a80eb302-f9e2-445b-9f28-92df6466defa"
+    },
+    {
+      "id": "APR-2cd95118",
+      "type": "quote",
+      "status": "pending",
+      "summary": "Quote for Test Client: shelving, lighting — $1723",
+      "detail": "Lead: Test Client\nServices: shelving, lighting\nSubtotal: $1625\nMargin: 42%\nTotal: $1723",
+      "risk": "medium",
+      "submitted_by": "intake-agent",
+      "created_at": "2026-05-19T00:32:30.431Z",
+      "quote_id": "2cd95118-3b96-4671-9388-457ba9bd9989",
+      "lead_id": "1d139392-7cd7-4d19-8cc4-66e0e70e336a"
+    },
+    {
+      "id": "APR-bc8ed8d5",
+      "type": "quote",
+      "status": "pending",
+      "summary": "Quote for DC Water Authority: cargo_management, partitions, ladder_racks — $3379",
+      "detail": "Lead: DC Water Authority (bids@dcwater.com) / (202) 555-3300\nServices: cargo_management, partitions, ladder_racks\nSubtotal: $3188\nMargin: 42%\nTotal: $3379",
+      "risk": "medium",
+      "submitted_by": "intake-agent",
+      "created_at": "2026-05-19T00:38:48.506Z",
+      "quote_id": "bc8ed8d5-dd96-428e-a038-4f3f502257d0",
+      "lead_id": "05f096f6-f511-4824-afcf-d304534eb0d6"
+    },
+    {
+      "id": "APR-c1c02ce6",
+      "type": "quote",
+      "status": "pending",
+      "summary": "Quote for DC Water Authority: cargo_management, partitions, ladder_racks — $3379",
+      "detail": "Lead: DC Water Authority (bids@dcwater.com) / (202) 555-3300\nServices: cargo_management, partitions, ladder_racks\nSubtotal: $3188\nMargin: 42%\nTotal: $3379",
+      "risk": "medium",
+      "submitted_by": "intake-agent",
+      "created_at": "2026-05-19T00:39:00.407Z",
+      "quote_id": "c1c02ce6-a2c7-4d57-900e-783054bc6601",
+      "lead_id": "b898a80d-b5d0-45b6-9995-6c39f107f38d"
+    },
+    {
+      "id": "APR-567f3aea",
+      "type": "quote",
+      "status": "pending",
+      "summary": "Quote for Event Test Client: shelving — $1127",
+      "detail": "Lead: Event Test Client\nServices: shelving\nSubtotal: $1063\nMargin: 42%\nTotal: $1127",
+      "risk": "medium",
+      "submitted_by": "intake-agent",
+      "created_at": "2026-05-19T04:19:08.959Z",
+      "quote_id": "567f3aea-5a13-4836-9266-39daf00b5417",
+      "lead_id": "503386a2-ffa7-420e-9d02-bbcfec921da8"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "agent-ray",
+  "name": "Ray",
+  "role": "SEO & Growth Engineer",
+  "department": "marketing",
+  "model": "deepseek/deepseek-v4-flash",
+  "approval_level": 2,
+  "permissions": ["read:site_data", "read:competitors", "write:drafts", "read:analytics"],
+  "tools": ["seo_audit", "keyword_research", "competitor_analysis", "site_scanner", "schema_builder"],
+  "memory": ["seo_history", "competitor_data", "keyword_tracking"],
+  "workflow_access": ["seo_audit", "content_optimization", "site_audit"],
+  "success_metrics": ["search_ranking_improvement", "technical_seo_score", "keyword_coverage"],
+  "fallback_behavior": "retry -> escalate_gary -> escalate_rick",
+  "status": "offline",
+  "current_task": null,
+  "last_heartbeat": null
+}

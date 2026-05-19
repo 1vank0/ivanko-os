@@ -1,0 +1,47 @@
+{
+  "name": "Dealer Work Request",
+  "slug": "up-dealer-request",
+  "business_id": "a0000000-0000-0000-0000-000000000003",
+  "description": "Process an upfit work request from a dealer through the portal",
+  "trigger_event": "dealer_work_request",
+  "status": "active",
+  "version": 1,
+  "definition": [
+    {
+      "name": "Normalize Request",
+      "agent": "portal-intake",
+      "action": "normalize",
+      "timeout_ms": 15000,
+      "retry_count": 2,
+      "approval_required": false,
+      "description": "Parse dealer request: vehicle info, services, timeline"
+    },
+    {
+      "name": "Check Vehicle Availability",
+      "agent": "fleet-tracker",
+      "action": "check_availability",
+      "timeout_ms": 10000,
+      "retry_count": 1,
+      "approval_required": false,
+      "description": "Verify vehicle specs match available upfit packages"
+    },
+    {
+      "name": "Assign Job Slot",
+      "agent": "scheduler",
+      "action": "assign_slot",
+      "timeout_ms": 15000,
+      "retry_count": 2,
+      "approval_required": false,
+      "description": "Find next available scheduling slot for this work type"
+    },
+    {
+      "name": "Confirm with Dealer",
+      "agent": "sales",
+      "action": "notify_dealer",
+      "timeout_ms": 10000,
+      "retry_count": 2,
+      "approval_required": false,
+      "description": "Send confirmation to dealer with timeline and quote reference"
+    }
+  ]
+}

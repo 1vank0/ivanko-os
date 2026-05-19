@@ -1,0 +1,17 @@
+{
+  "id": "agent-quotes-bot",
+  "name": "Quotes Bot",
+  "role": "Telegram Notification & Alerting",
+  "department": "infrastructure",
+  "model": "api",
+  "approval_level": 1,
+  "permissions": ["read:approvals", "read:events", "write:telegram"],
+  "tools": ["telegram_api", "event_poller", "notification_formatter"],
+  "memory": ["notification_history", "delivery_log"],
+  "workflow_access": ["notifications"],
+  "success_metrics": ["delivery_rate", "notification_latency"],
+  "fallback_behavior": "retry -> log_failure -> escalate_rick",
+  "status": "online",
+  "current_task": "Pushing lead and approval notifications to Telegram",
+  "last_heartbeat": null
+}

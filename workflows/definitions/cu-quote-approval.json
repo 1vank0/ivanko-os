@@ -1,0 +1,47 @@
+{
+  "name": "Quote Draft Approval",
+  "slug": "cu-quote-approval",
+  "business_id": "a0000000-0000-0000-0000-000000000002",
+  "description": "Approve, reject, or revise a drafted quote before sending",
+  "trigger_event": "quote_drafted",
+  "status": "active",
+  "version": 1,
+  "definition": [
+    {
+      "name": "Calculate Margins",
+      "agent": "buffett",
+      "action": "calculate_margin",
+      "timeout_ms": 10000,
+      "retry_count": 1,
+      "approval_required": false,
+      "description": "buffett validates margin percent and flags if below threshold"
+    },
+    {
+      "name": "Match Rebates",
+      "agent": "rebate-analyst",
+      "action": "match_rebates",
+      "timeout_ms": 15000,
+      "retry_count": 2,
+      "approval_required": false,
+      "description": "Check active rebate programs and match to quote line items"
+    },
+    {
+      "name": "Submit to Approval Center",
+      "agent": "approval-center",
+      "action": "submit",
+      "timeout_ms": 5000,
+      "retry_count": 0,
+      "approval_required": true,
+      "description": "Full quote with margins and rebates sent to ivan for approval"
+    },
+    {
+      "name": "On Approval: Mark Ready",
+      "agent": "estimator",
+      "action": "mark_ready",
+      "timeout_ms": 5000,
+      "retry_count": 1,
+      "approval_required": false,
+      "description": "Quote status → approved, ready to send"
+    }
+  ]
+}

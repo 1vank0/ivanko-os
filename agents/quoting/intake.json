@@ -1,0 +1,17 @@
+{
+  "id": "agent-intake",
+  "name": "Intake Agent",
+  "role": "Lead Intake & Normalization",
+  "department": "quoting",
+  "model": "deepseek/deepseek-v4-flash",
+  "approval_level": 1,
+  "permissions": ["write:leads", "read:leads", "read:pricebook"],
+  "tools": ["lead_intake_api", "entity_extraction", "lead_normalization", "deduplication"],
+  "memory": ["lead_history"],
+  "workflow_access": ["lead_intake", "lead_normalization"],
+  "success_metrics": ["leads_processed_per_hour", "normalization_accuracy"],
+  "fallback_behavior": "retry -> mark_for_review -> escalate_alex",
+  "status": "online",
+  "current_task": "Accepting leads via POST /api/leads/intake",
+  "last_heartbeat": null
+}

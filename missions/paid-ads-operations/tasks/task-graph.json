@@ -1,0 +1,43 @@
+{
+  "schema": "ivanko.task_graph.v1",
+  "mission_id": "mission-paid-ads-operations",
+  "mission_slug": "paid-ads-operations",
+  "objectives": [
+    {
+      "id": "OBJ-ADS-001",
+      "title": "Draft first no-spend campaign hypothesis",
+      "status": "Planning",
+      "owner_agent": "paid-ads-agent",
+      "order": 1,
+      "dependencies": [],
+      "tasks": [
+        {
+          "id": "TASK-ADS-001",
+          "title": "Draft first no-spend campaign hypothesis",
+          "status": "open",
+          "assigned_to": "paid-ads-agent",
+          "priority": "high",
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "alex"
+          },
+          "workflows": [
+            "campaign-research",
+            "offer-development"
+          ],
+          "agent_actions": [],
+          "created_at": "2026-05-19T04:54:53.878Z",
+          "updated_at": "2026-05-19T04:54:53.878Z"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "total_objectives": 1,
+    "open_tasks": 1,
+    "completed_tasks": 0,
+    "blocked_tasks": 0
+  },
+  "updated_at": "2026-05-19T04:54:53.878Z"
+}

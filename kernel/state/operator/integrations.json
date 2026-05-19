@@ -1,0 +1,52 @@
+{
+  "integrations": [
+    {
+      "id": "github",
+      "name": "GitHub",
+      "enabled": true,
+      "status": "connected",
+      "approval_required": true,
+      "credential_hint": "OAuth configured",
+      "logs": [
+        {
+          "timestamp": "2026-05-19T05:34:23.075Z",
+          "action": "test_connection",
+          "result": "connected"
+        },
+        {
+          "timestamp": "2026-05-19T05:34:23.074Z",
+          "action": "saved",
+          "status": "configured"
+        }
+      ],
+      "updated_at": "2026-05-19T05:34:23.074Z"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "enabled": true,
+      "status": "connected",
+      "approval_required": true,
+      "credential_hint": "Bot + chat configured",
+      "logs": []
+    },
+    {
+      "id": "shopmonkey",
+      "name": "Shopmonkey",
+      "enabled": false,
+      "status": "not_configured",
+      "approval_required": true,
+      "credential_hint": "API key needed",
+      "logs": []
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "enabled": true,
+      "status": "connected",
+      "approval_required": false,
+      "credential_hint": "OpenAI Codex OAuth",
+      "logs": []
+    }
+  ]
+}

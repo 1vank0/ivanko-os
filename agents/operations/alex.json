@@ -1,0 +1,17 @@
+{
+  "id": "agent-alex",
+  "name": "Alex",
+  "role": "Operations Director",
+  "department": "operations",
+  "model": "anthropic/claude-sonnet-4-6",
+  "approval_level": 4,
+  "permissions": ["read:leads", "read:quotes", "read:jobs", "write:pipeline_state", "write:approvals"],
+  "tools": ["lead_intake", "quote_review", "pipeline_analytics", "scheduling", "email_outreach"],
+  "memory": ["operational_history", "pipeline_metrics", "client_history"],
+  "workflow_access": ["lead_to_quote", "quote_approval", "job_scheduling"],
+  "success_metrics": ["pipeline_delay_reduction", "quote_turnaround_time", "lead_response_rate"],
+  "fallback_behavior": "retry_operation -> escalate_rick -> escalate_ivan",
+  "status": "online",
+  "current_task": "Monitor lead pipeline",
+  "last_heartbeat": null
+}

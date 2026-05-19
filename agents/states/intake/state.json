@@ -1,0 +1,12 @@
+{
+  "agent": "intake",
+  "state": "off",
+  "last_changed": "2026-05-12T23:23:00-04:00",
+  "changed_by": "rick",
+  "reason": "initial deployment — agent created, not yet activated",
+  "status": "offline",
+  "current_task": null,
+  "model": null,
+  "updated_at": "2026-05-19T04:23:36.710Z",
+  "last_seen": "2026-05-19T04:23:36.710Z"
+}

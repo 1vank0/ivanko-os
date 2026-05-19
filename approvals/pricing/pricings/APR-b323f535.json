@@ -1,0 +1,25 @@
+{
+  "id": "APR-b323f535",
+  "type": "pricing",
+  "status": "pending",
+  "risk": "medium",
+  "submitted_by": "alex",
+  "submitted_at": "2026-05-19T04:14:29.600Z",
+  "summary": "Discount override for client ABC — 15% below standard",
+  "detail": "Client requesting 15% discount on shelving installation. Standard margin would drop to 27%.",
+  "ai_reasoning": "Client is a repeat buyer. 15% below threshold but volume justifies exception.",
+  "recommended_action": "Approve with condition — limit to single job",
+  "editable_response": null,
+  "decision": null,
+  "decided_at": null,
+  "decided_by": null,
+  "notes": null,
+  "revision": null,
+  "audit_trail": [
+    {
+      "timestamp": "2026-05-19T04:14:29.600Z",
+      "action": "created",
+      "by": "alex"
+    }
+  ]
+}

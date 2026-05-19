@@ -1,0 +1,24 @@
+{
+  "tasks": [
+    {
+      "id": "task_1",
+      "title": "Configure Vercel custom domain",
+      "description": "Point ivanko.justlineit.com at the Vercel deployment. DNS, SSL, and project settings.",
+      "owner": "Musk",
+      "status": "pending",
+      "priority": "high"
+    },
+    {
+      "id": "TASK-1779151370078-en3ca3",
+      "title": "Review new leads",
+      "description": "",
+      "status": "open",
+      "priority": "high",
+      "assigned_to": "alex",
+      "created_at": "2026-05-19T00:42:50.078Z",
+      "updated_at": "2026-05-19T00:42:50.078Z",
+      "entity_type": null,
+      "entity_id": null
+    }
+  ]
+}

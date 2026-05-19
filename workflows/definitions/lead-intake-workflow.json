@@ -1,0 +1,75 @@
+{
+  "name": "lead-intake-workflow",
+  "workflow_name": "lead-intake-workflow",
+  "description": "Simulate lead creation → qualification → quote request (should succeed)",
+  "agent": "intake",
+  "max_retries": 2,
+  "steps": [
+    {
+      "name": "lead-received",
+      "step_name": "lead-received",
+      "description": "Receive new lead from website form submission",
+      "action": "simulate",
+      "actor": "intake-agent",
+      "action_name": "lead_received",
+      "entity_type": "lead",
+      "entity_id": "LEAD-2026-0513-001",
+      "queue": "new_leads",
+      "queue_action": "enqueue",
+      "details": "Lead received from capitalupfitters.com/quote — Ford Transit 250, shelving + rack",
+      "output": "LEAD-2026-0513-001 queued for intake processing"
+    },
+    {
+      "name": "lead-normalized",
+      "step_name": "lead-normalized",
+      "description": "Normalize lead data — extract fields, validate contact info",
+      "action": "simulate",
+      "actor": "intake-agent",
+      "action_name": "lead_normalized",
+      "entity_type": "lead",
+      "entity_id": "LEAD-2026-0513-001",
+      "queue": "new_leads",
+      "queue_action": "processed",
+      "details": "Lead normalized: Contact: John Doe, Company: ACME Fleet, Vehicle: 2025 Ford Transit 250, Services: shelving,cargo_rack",
+      "output": "Lead normalized with confidence 92%"
+    },
+    {
+      "name": "lead-qualified",
+      "step_name": "lead-qualified",
+      "description": "Qualify lead — check budget, timeline, decision maker",
+      "action": "simulate",
+      "actor": "intake-agent",
+      "action_name": "lead_qualified",
+      "entity_type": "lead",
+      "entity_id": "LEAD-2026-0513-001",
+      "details": "Lead qualified: Budget confirmed ($3k-5k), Timeline: 2 weeks, DM: John Doe",
+      "output": "Lead qualified — moving to quote stage"
+    },
+    {
+      "name": "quote-requested",
+      "step_name": "quote-requested",
+      "description": "Create quote request and route to estimator",
+      "action": "simulate",
+      "actor": "intake-agent",
+      "action_name": "quote_requested",
+      "entity_type": "quote",
+      "entity_id": "QUOTE-2026-0513-001",
+      "queue": "pending_quotes",
+      "queue_action": "enqueue",
+      "details": "Quote request created for LEAD-2026-0513-001 — Ford Transit 250 upfit",
+      "output": "QUOTE-2026-0513-001 queued for estimator"
+    },
+    {
+      "name": "intake-notification",
+      "step_name": "intake-notification",
+      "description": "Notify team of new qualified lead",
+      "action": "simulate",
+      "actor": "engine",
+      "action_name": "notification_sent",
+      "entity_type": "notification",
+      "entity_id": "LEAD-2026-0513-001",
+      "details": "Team notified of new qualified lead via dashboard",
+      "output": "Notification sent to pipeline dashboard"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "ivanko.agent.v1",
+  "id": "partnership-scout",
+  "name": "Partnership Scout",
+  "department": "operations",
+  "role": "Partner target research",
+  "tools": [
+    "web_search",
+    "web_fetch",
+    "memory_search",
+    "file_read",
+    "event_emit"
+  ],
+  "memory": [
+    "agents/operations/partnership-scout.md"
+  ],
+  "permissions": {
+    "outbound_comms": false,
+    "spending": false,
+    "pricing_final": false,
+    "internal_tasks": true,
+    "draft_outputs": true
+  },
+  "model": "openai-codex/gpt-5.5",
+  "workflow_access": [
+    "research",
+    "draft",
+    "analyze",
+    "report"
+  ],
+  "success_metrics": [
+    "draft_quality",
+    "accuracy",
+    "approval_rate",
+    "cycle_time"
+  ],
+  "approval_level": "draft_only",
+  "fallback_behavior": "escalate_to_owner_agent_after_uncertainty_or_failure",
+  "status": "available",
+  "created_at": "2026-05-19T04:54:53.878Z",
+  "updated_at": "2026-05-19T04:54:53.878Z"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "APR-e4f03f47",
+  "type": "task",
+  "category": "escalations",
+  "status": "approved",
+  "title": "Approve blog recommendation",
+  "mission": "seo-mission-51df",
+  "task": "TASK-2a3c40b2",
+  "agent": "seo-analyst",
+  "proposed_action": "",
+  "risk": "medium",
+  "output_preview": "Draft blog recommendation",
+  "summary": "Approve blog recommendation",
+  "detail": "Draft blog recommendation",
+  "submitted_by": "seo-analyst",
+  "submitted_at": "2026-05-19T05:23:06.578Z",
+  "decision": "approved",
+  "decided_at": "2026-05-19T05:23:06.580Z",
+  "decided_by": "ivan",
+  "audit_trail": [
+    {
+      "timestamp": "2026-05-19T05:23:06.578Z",
+      "action": "created",
+      "by": "seo-analyst"
+    },
+    {
+      "timestamp": "2026-05-19T05:23:06.580Z",
+      "action": "approved",
+      "by": "ivan",
+      "notes": null
+    }
+  ],
+  "notes": null
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Capital Upfitters Lead Intake",
+  "slug": "cu-lead-intake",
+  "business_id": "a0000000-0000-0000-0000-000000000002",
+  "description": "Normalize, qualify, and quote a new lead from any source",
+  "trigger_event": "lead_created",
+  "status": "active",
+  "version": 1,
+  "definition": [
+    {
+      "name": "Normalize Lead",
+      "agent": "intake",
+      "action": "normalize",
+      "timeout_ms": 30000,
+      "retry_count": 2,
+      "approval_required": false,
+      "description": "intake-agent normalizes lead fields, extracts vehicle info, determines source"
+    },
+    {
+      "name": "Qualify Lead",
+      "agent": "jeff",
+      "action": "qualify",
+      "timeout_ms": 15000,
+      "retry_count": 2,
+      "approval_required": false,
+      "description": "jeff classifies lead type: fleet_operator, dealer, individual, fleet_owner"
+    },
+    {
+      "name": "Draft Quote",
+      "agent": "estimator",
+      "action": "draft_quote",
+      "timeout_ms": 60000,
+      "retry_count": 3,
+      "approval_required": false,
+      "description": "estimator-agent creates line items with parts + labor"
+    },
+    {
+      "name": "Submit for Approval",
+      "agent": "approval-center",
+      "action": "submit_approval",
+      "timeout_ms": 5000,
+      "retry_count": 0,
+      "approval_required": true,
+      "description": "Quote enters approval queue — ivan reviews and approves/rejects/revises"
+    },
+    {
+      "name": "Send Quote to Client",
+      "agent": "sales",
+      "action": "send_quote",
+      "timeout_ms": 15000,
+      "retry_count": 2,
+      "approval_required": false,
+      "description": "Approved quote sent to client via email/portal"
+    }
+  ]
+}

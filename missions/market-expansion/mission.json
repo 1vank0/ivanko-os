@@ -1,0 +1,49 @@
+{
+  "schema": "ivanko.mission.v2",
+  "id": "mission-market-expansion",
+  "slug": "market-expansion",
+  "name": "Market Expansion",
+  "definition": "A long-running operational objective managed by AI agents.",
+  "division": "upfit-portal",
+  "status": "Planning",
+  "owner_agent": "alex",
+  "assigned_agents": [
+    "market-research-agent",
+    "competitor-research-agent",
+    "pricing-strategist",
+    "partnership-scout"
+  ],
+  "room": {
+    "name": "MARKET EXPANSION CENTER",
+    "path": "missions/market-expansion/room",
+    "type": "persistent_ai_operational_collaboration"
+  },
+  "objective": "Research adjacent markets, verticals, geographies, and partnership paths for Upfit Portal.",
+  "memory_context": "missions/market-expansion/memory",
+  "workflows": [
+    "market-analysis",
+    "competitor-research",
+    "pricing-analysis",
+    "partnership-map"
+  ],
+  "approval_routing": [
+    "strategic direction",
+    "budget",
+    "partnership outreach"
+  ],
+  "kpis": {
+    "markets_reviewed": 0,
+    "competitors_analyzed": 0,
+    "recommendations": 0
+  },
+  "task_graph": "missions/market-expansion/tasks/task-graph.json",
+  "reporting": {
+    "cadence": "daily_when_active",
+    "reports_path": "missions/market-expansion/room/reports",
+    "executive_summary_required": true
+  },
+  "logs_path": "missions/market-expansion/room/logs/events.jsonl",
+  "created_at": "2026-05-19T04:54:53.878Z",
+  "updated_at": "2026-05-19T04:54:53.878Z",
+  "deleted_at": null
+}

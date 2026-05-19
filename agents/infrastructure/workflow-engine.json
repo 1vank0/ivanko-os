@@ -1,0 +1,17 @@
+{
+  "id": "agent-workflow-engine",
+  "name": "Workflow Engine",
+  "role": "Workflow Execution & State Transitions",
+  "department": "infrastructure",
+  "model": "deepseek/deepseek-v4-flash",
+  "approval_level": 1,
+  "permissions": ["read:workflows", "read:state", "write:runs", "write:audit", "execute:workflows"],
+  "tools": ["workflow_runner", "step_executor", "retry_handler", "sse_broadcaster"],
+  "memory": ["workflow_history", "execution_logs"],
+  "workflow_access": ["all_workflows"],
+  "success_metrics": ["workflow_completion_rate", "execution_accuracy"],
+  "fallback_behavior": "retry_step -> fail_workflow -> escalate_jeff",
+  "status": "online",
+  "current_task": "Available for workflow execution",
+  "last_heartbeat": null
+}

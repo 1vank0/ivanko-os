@@ -1,0 +1,59 @@
+{
+  "schema": "ivanko.mission.v2",
+  "id": "mission-new-venture-builder",
+  "slug": "new-venture-builder",
+  "name": "New Venture Builder",
+  "definition": "A long-running operational objective managed by AI agents.",
+  "division": "ventures",
+  "status": "Planning",
+  "owner_agent": "rick",
+  "assigned_agents": [
+    "venture-research-agent",
+    "local-market-analyst",
+    "brand-strategist",
+    "web-architect",
+    "ads-opportunity-agent",
+    "licensing-research-agent",
+    "operations-planner"
+  ],
+  "room": {
+    "name": "NEW VENTURE BUILDER",
+    "path": "missions/new-venture-builder/room",
+    "type": "persistent_ai_operational_collaboration"
+  },
+  "objective": "Autonomously research new business ideas and return executive launch recommendation reports for Ivan approval.",
+  "memory_context": "missions/new-venture-builder/memory",
+  "workflows": [
+    "competition-research",
+    "local-market-analysis",
+    "margin-analysis",
+    "branding-concept",
+    "website-blueprint",
+    "seo-structure",
+    "ads-opportunity-analysis",
+    "licensing-requirements",
+    "market-penetration-strategy",
+    "executive-report"
+  ],
+  "approval_routing": [
+    "venture go/no-go",
+    "budget",
+    "brand launch",
+    "spend"
+  ],
+  "kpis": {
+    "ideas_researched": 0,
+    "reports_completed": 0,
+    "ventures_approved": 0
+  },
+  "task_graph": "missions/new-venture-builder/tasks/task-graph.json",
+  "reporting": {
+    "cadence": "daily_when_active",
+    "reports_path": "missions/new-venture-builder/room/reports",
+    "executive_summary_required": true
+  },
+  "logs_path": "missions/new-venture-builder/room/logs/events.jsonl",
+  "created_at": "2026-05-19T04:54:53.878Z",
+  "updated_at": "2026-05-19T04:54:53.878Z",
+  "deleted_at": null
+}

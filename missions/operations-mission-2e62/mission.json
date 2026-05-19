@@ -1,0 +1,44 @@
+{
+  "schema": "ivanko.mission.v3",
+  "id": "mission-operations-mission-2e62",
+  "slug": "operations-mission-2e62",
+  "name": "Operations Mission",
+  "type": "Operations",
+  "definition": "A long-running operational objective managed by AI agents.",
+  "division": "capital-upfitters",
+  "status": "Planning",
+  "priority": "medium",
+  "due_date": null,
+  "owner_agent": "rick",
+  "assigned_agents": [
+    "rick",
+    "operations-planner"
+  ],
+  "tools_needed": [],
+  "approval_routing": [
+    "outbound actions",
+    "spend",
+    "publishing",
+    "deployments"
+  ],
+  "success_criteria": "Operator-defined success criteria; refine in mission brief.",
+  "objective": "blog plan",
+  "starting_prompt": "create blog plan",
+  "room": {
+    "name": "OPERATIONS MISSION ROOM",
+    "path": "missions/operations-mission-2e62/room",
+    "type": "persistent_ai_operational_collaboration"
+  },
+  "memory_context": "missions/operations-mission-2e62/memory",
+  "workflows": [],
+  "task_graph": "missions/operations-mission-2e62/tasks/task-graph.json",
+  "reporting": {
+    "cadence": "on_change_and_daily_when_active",
+    "reports_path": "missions/operations-mission-2e62/room/reports",
+    "executive_summary_required": true
+  },
+  "logs_path": "missions/operations-mission-2e62/room/logs/events.jsonl",
+  "created_at": "2026-05-19T11:20:46.257Z",
+  "updated_at": "2026-05-19T11:20:46.257Z",
+  "deleted_at": null
+}

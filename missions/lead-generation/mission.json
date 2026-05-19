@@ -1,0 +1,52 @@
+{
+  "schema": "ivanko.mission.v2",
+  "id": "mission-lead-generation",
+  "slug": "lead-generation",
+  "name": "Lead Generation",
+  "definition": "A long-running operational objective managed by AI agents.",
+  "division": "capital-upfitters",
+  "status": "Planning",
+  "owner_agent": "alex",
+  "assigned_agents": [
+    "fleet-outreach-agent",
+    "qualification-agent",
+    "crm-enrichment-agent",
+    "offer-strategist"
+  ],
+  "room": {
+    "name": "LEAD GEN COMMAND",
+    "path": "missions/lead-generation/room",
+    "type": "persistent_ai_operational_collaboration"
+  },
+  "objective": "Generate qualified commercial upfitting leads while routing every external message through approval.",
+  "memory_context": "missions/lead-generation/memory",
+  "workflows": [
+    "prospect-list-building",
+    "qualification",
+    "offer-draft",
+    "outreach-draft",
+    "crm-enrichment",
+    "quote-handoff"
+  ],
+  "approval_routing": [
+    "outbound outreach",
+    "pricing",
+    "offer changes"
+  ],
+  "kpis": {
+    "prospects_identified": 0,
+    "outreach_drafts": 0,
+    "qualified_leads": 0,
+    "quote_handoffs": 0
+  },
+  "task_graph": "missions/lead-generation/tasks/task-graph.json",
+  "reporting": {
+    "cadence": "daily_when_active",
+    "reports_path": "missions/lead-generation/room/reports",
+    "executive_summary_required": true
+  },
+  "logs_path": "missions/lead-generation/room/logs/events.jsonl",
+  "created_at": "2026-05-19T04:54:53.878Z",
+  "updated_at": "2026-05-19T04:54:53.878Z",
+  "deleted_at": null
+}

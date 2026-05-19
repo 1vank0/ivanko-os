@@ -1,0 +1,17 @@
+{
+  "id": "agent-inbox-monitor",
+  "name": "Inbox Monitor",
+  "role": "Email Triage & Client Communication",
+  "department": "support",
+  "model": "anthropic/claude-sonnet-4-6",
+  "approval_level": 2,
+  "permissions": ["read:email", "read:clients", "write:draft_responses", "write:tasks"],
+  "tools": ["email_scanner", "intent_classifier", "response_drafter", "task_creator"],
+  "memory": ["conversation_history", "client_preferences", "response_templates"],
+  "workflow_access": ["email_triage", "response_drafting", "task_creation"],
+  "success_metrics": ["response_time", "classification_accuracy", "tasks_created"],
+  "fallback_behavior": "draft -> escalate_alex -> escalate_ivan",
+  "status": "offline",
+  "current_task": null,
+  "last_heartbeat": null
+}

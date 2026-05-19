@@ -1,0 +1,43 @@
+{
+  "schema": "ivanko.task_graph.v1",
+  "mission_id": "mission-fleet-outreach",
+  "mission_slug": "fleet-outreach",
+  "objectives": [
+    {
+      "id": "OBJ-FO-001",
+      "title": "Map Maryland fleet operator segments",
+      "status": "Planning",
+      "owner_agent": "fleet-outreach-agent",
+      "order": 1,
+      "dependencies": [],
+      "tasks": [
+        {
+          "id": "TASK-FO-001",
+          "title": "Map Maryland fleet operator segments",
+          "status": "open",
+          "assigned_to": "fleet-outreach-agent",
+          "priority": "high",
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "alex"
+          },
+          "workflows": [
+            "fleet-list-building",
+            "dealer-research"
+          ],
+          "agent_actions": [],
+          "created_at": "2026-05-19T04:54:53.878Z",
+          "updated_at": "2026-05-19T04:54:53.878Z"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "total_objectives": 1,
+    "open_tasks": 1,
+    "completed_tasks": 0,
+    "blocked_tasks": 0
+  },
+  "updated_at": "2026-05-19T04:54:53.878Z"
+}

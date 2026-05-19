@@ -1,0 +1,74 @@
+{
+  "schema": "ivanko.task_graph.v1",
+  "mission_id": "mission-competitor-intelligence",
+  "mission_slug": "competitor-intelligence",
+  "objectives": [
+    {
+      "id": "OBJ-CI-001",
+      "title": "Identify first 10 MD/DC/VA upfit competitors",
+      "status": "Planning",
+      "owner_agent": "competitor-research-agent",
+      "order": 1,
+      "dependencies": [],
+      "tasks": [
+        {
+          "id": "TASK-CI-001",
+          "title": "Identify first 10 MD/DC/VA upfit competitors",
+          "status": "queued",
+          "assigned_to": "competitor-research-agent",
+          "priority": "high",
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "workflows": [
+            "competitor-scan",
+            "pricing-monitor"
+          ],
+          "agent_actions": [],
+          "created_at": "2026-05-19T04:54:53.878Z",
+          "updated_at": "2026-05-19T11:20:23.137Z",
+          "next_action": "Rerun requested by operator",
+          "logs": [
+            {
+              "timestamp": "2026-05-19T11:20:23.137Z",
+              "event": "task_updated",
+              "patch": {
+                "status": "queued",
+                "next_action": "Rerun requested by operator"
+              }
+            }
+          ]
+        },
+        {
+          "id": "TASK-b1aac5f2",
+          "title": "Operator review: activate mission run cadence",
+          "status": "open",
+          "assigned_to": "jeff",
+          "priority": "high",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "rick"
+          },
+          "workflows": [
+            "approval-routing",
+            "mission-cadence-setup"
+          ],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:08:14.652Z",
+          "updated_at": "2026-05-19T05:08:14.652Z"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "total_objectives": 1,
+    "open_tasks": 2,
+    "completed_tasks": 0,
+    "blocked_tasks": 0
+  },
+  "updated_at": "2026-05-19T11:20:23.137Z"
+}

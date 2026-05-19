@@ -130,8 +130,21 @@ Add to `HEARTBEAT.md` monitoring checklist.
 Add floor card to Mission Control dashboard.
 Notify Ivan: `🟢 FLOOR LAUNCHED: [Business Name] is now active in IVANKO OS`
 
+## Idea Submission
+To submit a new business idea, simply tell me:
+
+> "New idea: [Business Type] — [one-line concept]"
+
+I will:
+1. Create a venture file in `ventures/active/`
+2. Add it to the pipeline at `ventures/pipeline.md`
+3. Assign the appropriate agents based on venture type
+4. Begin market research automatically
+
 ## Current Floor Status
 - Capital Upfitters: ACTIVE (Floor 1)
 - Upfit Portal: ACTIVE (Floor 2 — build phase)
 - HVAC: FUTURE
 - Power Washing: FUTURE
+
+See `ventures/pipeline.md` for all active ventures and their stages.

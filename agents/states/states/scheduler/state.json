@@ -1,0 +1,7 @@
+{
+ "agent": "scheduler",
+ "state": "off",
+ "last_changed": "2026-05-12T23:23:00-04:00",
+ "changed_by": "rick",
+ "reason": "initial deployment — agent created, not yet activated"
+}

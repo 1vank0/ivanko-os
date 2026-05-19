@@ -1,0 +1,144 @@
+{
+  "schema": "ivanko.task_graph.v1",
+  "mission_id": "mission-operations-mission-2e62",
+  "mission_slug": "operations-mission-2e62",
+  "objectives": [
+    {
+      "id": "OBJ-f5512a97",
+      "title": "blog plan",
+      "status": "planning",
+      "owner_agent": "rick",
+      "order": 1,
+      "dependencies": [],
+      "tasks": [
+        {
+          "id": "TASK-c2cb4a28",
+          "title": "Clarify objective",
+          "description": "create blog plan",
+          "status": "queued",
+          "priority": "high",
+          "assigned_agent": "rick",
+          "assigned_to": "rick",
+          "model_route": "large_planning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "rick"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T11:20:46.261Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T11:20:46.261Z",
+          "updated_at": "2026-05-19T11:20:46.261Z"
+        },
+        {
+          "id": "TASK-c56e6505",
+          "title": "Research operating context",
+          "description": "create blog plan",
+          "status": "queued",
+          "priority": "medium",
+          "assigned_agent": "operations-planner",
+          "assigned_to": "operations-planner",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "rick"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T11:20:46.262Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T11:20:46.262Z",
+          "updated_at": "2026-05-19T11:20:46.262Z"
+        },
+        {
+          "id": "TASK-9646f501",
+          "title": "Draft recommendation",
+          "description": "create blog plan",
+          "status": "queued",
+          "priority": "medium",
+          "assigned_agent": "rick",
+          "assigned_to": "rick",
+          "model_route": "large_planning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "rick"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T11:20:46.265Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T11:20:46.265Z",
+          "updated_at": "2026-05-19T11:20:46.265Z"
+        },
+        {
+          "id": "TASK-b6d7ca67",
+          "title": "Route approval if consequential",
+          "description": "create blog plan",
+          "status": "queued",
+          "priority": "medium",
+          "assigned_agent": "operations-planner",
+          "assigned_to": "operations-planner",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "rick"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T11:20:46.267Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T11:20:46.267Z",
+          "updated_at": "2026-05-19T11:20:46.267Z"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "total_objectives": 1,
+    "open_tasks": 4,
+    "completed_tasks": 0,
+    "blocked_tasks": 0
+  },
+  "updated_at": "2026-05-19T11:20:46.267Z"
+}

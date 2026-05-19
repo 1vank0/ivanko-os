@@ -1,0 +1,48 @@
+{
+  "schema": "ivanko.mission.v3",
+  "id": "mission-new-venture-mission-378c",
+  "slug": "new-venture-mission-378c",
+  "name": "New Venture Mission",
+  "type": "New Venture",
+  "definition": "A long-running operational objective managed by AI agents.",
+  "division": "ventures",
+  "status": "Planning",
+  "priority": "medium",
+  "due_date": null,
+  "owner_agent": "rick",
+  "assigned_agents": [
+    "venture-research-agent",
+    "local-market-analyst",
+    "brand-strategist",
+    "web-architect",
+    "licensing-research-agent",
+    "operations-planner"
+  ],
+  "tools_needed": [],
+  "approval_routing": [
+    "outbound actions",
+    "spend",
+    "publishing",
+    "deployments"
+  ],
+  "success_criteria": "Operator-defined success criteria; refine in mission brief.",
+  "objective": "new HVAC venture research mission.",
+  "starting_prompt": "Create a new HVAC venture research mission.",
+  "room": {
+    "name": "NEW VENTURE MISSION ROOM",
+    "path": "missions/new-venture-mission-378c/room",
+    "type": "persistent_ai_operational_collaboration"
+  },
+  "memory_context": "missions/new-venture-mission-378c/memory",
+  "workflows": [],
+  "task_graph": "missions/new-venture-mission-378c/tasks/task-graph.json",
+  "reporting": {
+    "cadence": "on_change_and_daily_when_active",
+    "reports_path": "missions/new-venture-mission-378c/room/reports",
+    "executive_summary_required": true
+  },
+  "logs_path": "missions/new-venture-mission-378c/room/logs/events.jsonl",
+  "created_at": "2026-05-19T05:34:23.069Z",
+  "updated_at": "2026-05-19T05:34:23.069Z",
+  "deleted_at": null
+}

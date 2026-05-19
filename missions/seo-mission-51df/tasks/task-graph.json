@@ -1,0 +1,190 @@
+{
+  "schema": "ivanko.task_graph.v1",
+  "mission_id": "mission-seo-mission-51df",
+  "mission_slug": "seo-mission-51df",
+  "objectives": [
+    {
+      "id": "OBJ-e080361d",
+      "title": "SEO mission: Capital Upfitters to improve bedliner pages.",
+      "status": "planning",
+      "owner_agent": "jeff",
+      "order": 1,
+      "dependencies": [],
+      "tasks": [
+        {
+          "id": "TASK-24e3842b",
+          "title": "Audit current bedliner/service page opportunity",
+          "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+          "status": "queued",
+          "priority": "high",
+          "assigned_agent": "seo-analyst",
+          "assigned_to": "seo-analyst",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T05:23:06.569Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:23:06.569Z",
+          "updated_at": "2026-05-19T05:23:06.569Z"
+        },
+        {
+          "id": "TASK-cea64be5",
+          "title": "Build keyword map",
+          "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+          "status": "queued",
+          "priority": "medium",
+          "assigned_agent": "keyword-research-agent",
+          "assigned_to": "keyword-research-agent",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T05:23:06.570Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:23:06.570Z",
+          "updated_at": "2026-05-19T05:23:06.570Z"
+        },
+        {
+          "id": "TASK-8dfda078",
+          "title": "Compare top competitors",
+          "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+          "status": "queued",
+          "priority": "medium",
+          "assigned_agent": "competitor-monitor",
+          "assigned_to": "competitor-monitor",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T05:23:06.571Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:23:06.571Z",
+          "updated_at": "2026-05-19T05:23:06.571Z"
+        },
+        {
+          "id": "TASK-d52dd120",
+          "title": "Draft page/content recommendations",
+          "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+          "status": "queued",
+          "priority": "medium",
+          "assigned_agent": "schema-optimizer",
+          "assigned_to": "schema-optimizer",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T05:23:06.571Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:23:06.571Z",
+          "updated_at": "2026-05-19T05:23:06.571Z"
+        },
+        {
+          "id": "TASK-2a3c40b2",
+          "title": "Add competitor comparison for LINE-X and Rhino Linings.",
+          "description": "Add competitor comparison for LINE-X and Rhino Linings.",
+          "status": "completed",
+          "priority": "medium",
+          "assigned_agent": "competitor-research-agent",
+          "assigned_to": "competitor-research-agent",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T05:23:06.574Z",
+              "event": "task_created",
+              "by": "rick"
+            },
+            {
+              "timestamp": "2026-05-19T05:23:06.579Z",
+              "event": "task_updated",
+              "patch": {
+                "status": "awaiting_approval",
+                "next_action": "Awaiting Ivan approval"
+              }
+            },
+            {
+              "timestamp": "2026-05-19T05:23:06.580Z",
+              "event": "task_updated",
+              "patch": {
+                "status": "completed",
+                "next_action": "Approved by Ivan"
+              }
+            }
+          ],
+          "next_action": "Approved by Ivan",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:23:06.574Z",
+          "updated_at": "2026-05-19T05:23:06.580Z"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "total_objectives": 1,
+    "open_tasks": 4,
+    "completed_tasks": 1,
+    "blocked_tasks": 0
+  },
+  "updated_at": "2026-05-19T05:23:06.580Z"
+}

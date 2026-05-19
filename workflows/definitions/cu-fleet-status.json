@@ -1,0 +1,47 @@
+{
+  "name": "Fleet Job Status Update",
+  "slug": "cu-fleet-status",
+  "business_id": "a0000000-0000-0000-0000-000000000002",
+  "description": "Update fleet job status and notify relevant parties",
+  "trigger_event": "job_status_change",
+  "status": "active",
+  "version": 1,
+  "definition": [
+    {
+      "name": "Log Status Change",
+      "agent": "fleet-tracker",
+      "action": "log_status",
+      "timeout_ms": 5000,
+      "retry_count": 1,
+      "approval_required": false,
+      "description": "Record status transition in job timeline"
+    },
+    {
+      "name": "Update CRM Timeline",
+      "agent": "crm-enrichment",
+      "action": "update_timeline",
+      "timeout_ms": 10000,
+      "retry_count": 1,
+      "approval_required": false,
+      "description": "Append status change to customer communication timeline"
+    },
+    {
+      "name": "Notify Client",
+      "agent": "follow-up",
+      "action": "notify_client",
+      "timeout_ms": 15000,
+      "retry_count": 2,
+      "approval_required": true,
+      "description": "Draft notification to client — ivan approves before sending"
+    },
+    {
+      "name": "If Complete: Trigger Invoice",
+      "agent": "buffett",
+      "action": "trigger_invoice",
+      "timeout_ms": 10000,
+      "retry_count": 1,
+      "approval_required": false,
+      "description": "If status=complete, generate invoice and send to ivan for review"
+    }
+  ]
+}

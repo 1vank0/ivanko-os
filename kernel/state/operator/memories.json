@@ -1,0 +1,24 @@
+{
+  "memories": [
+    {
+      "id": "MEM-3495e839",
+      "category": "Pricing",
+      "division": "capital-upfitters",
+      "mission": null,
+      "text": "Patriot Liner Core starts at $649 and Premium UV+ starts at $795.",
+      "source": "manual",
+      "created_at": "2026-05-19T05:34:23.080Z",
+      "updated_at": "2026-05-19T05:34:23.080Z"
+    },
+    {
+      "id": "MEM-9e212aef",
+      "category": "Pricing",
+      "division": "capital-upfitters",
+      "mission": null,
+      "text": "Patriot Liner Core starts at $649 and Premium UV+ starts at $795.",
+      "source": "manual",
+      "created_at": "2026-05-19T05:23:06.577Z",
+      "updated_at": "2026-05-19T05:23:06.577Z"
+    }
+  ]
+}

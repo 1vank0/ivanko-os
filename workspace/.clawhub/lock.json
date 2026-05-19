@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "skills": {
+    "self-improving-agent": {
+      "version": "3.0.21",
+      "installedAt": 1778677629384
+    },
+    "ops-framework": {
+      "version": "0.1.0",
+      "installedAt": 1779148892269
+    },
+    "logging-observability": {
+      "version": "0.1.0",
+      "installedAt": 1779148898006
+    },
+    "openclaw-skill-observability": {
+      "version": "0.1.0",
+      "installedAt": 1779148901490
+    },
+    "openclaw-backup": {
+      "version": "1.0.0",
+      "installedAt": 1779148906608
+    },
+    "monitoring": {
+      "version": "1.0.0",
+      "installedAt": 1779148910297
+    },
+    "dashboard": {
+      "version": "1.0.1",
+      "installedAt": 1779148913559
+    },
+    "pipeline": {
+      "version": "2.0.0",
+      "installedAt": 1779148920780
+    },
+    "data-pipeline-toolkit": {
+      "version": "1.0.0",
+      "installedAt": 1779148924008
+    },
+    "cron": {
+      "version": "1.0.0",
+      "installedAt": 1779148927307
+    },
+    "self-improving": {
+      "version": "1.2.16",
+      "installedAt": 1779148930383
+    },
+    "yuyonghao-observability": {
+      "version": "0.1.1",
+      "installedAt": 1779148937145
+    },
+    "openclaw-healthcheck": {
+      "version": "0.1.1",
+      "installedAt": 1779148940416
+    },
+    "openclaw-cron-setup": {
+      "version": "1.0.0",
+      "installedAt": 1779148943362
+    },
+    "superpowers": {
+      "version": "1.0.0",
+      "installedAt": 1779163499675
+    },
+    "memory": {
+      "version": "1.0.2",
+      "installedAt": 1779163874569
+    },
+    "knowledge-base-001": {
+      "version": "1.0.0",
+      "installedAt": 1779163878749
+    },
+    "event": {
+      "version": "1.0.0",
+      "installedAt": 1779164246072
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "agent-ivan",
+  "name": "Ivan Ko",
+  "role": "Chief Executive Officer / Owner",
+  "department": "executive",
+  "model": "human",
+  "approval_level": 5,
+  "permissions": ["read:all", "write:all", "approve:all", "deploy:all", "spend:all"],
+  "tools": ["approval_queue", "dashboard", "telegram"],
+  "memory": ["business_context", "strategic_decisions"],
+  "workflow_access": ["all"],
+  "success_metrics": ["revenue", "profit_margin", "client_satisfaction"],
+  "fallback_behavior": "N/A — human operator",
+  "status": "online",
+  "current_task": "Final approval authority",
+  "last_heartbeat": null
+}

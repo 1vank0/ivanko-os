@@ -1,0 +1,12 @@
+{
+  "agent": "gary",
+  "state": "off",
+  "last_changed": "2026-05-13T00:30:00-04:00",
+  "changed_by": "rick",
+  "reason": "operational AGENT.md deployed — ready for activation",
+  "status": "online",
+  "current_task": "Content review",
+  "model": null,
+  "updated_at": "2026-05-19T04:23:47.584Z",
+  "last_seen": "2026-05-19T04:23:47.584Z"
+}

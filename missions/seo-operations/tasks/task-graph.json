@@ -1,0 +1,167 @@
+{
+  "schema": "ivanko.task_graph.v1",
+  "mission_id": "mission-seo-operations",
+  "mission_slug": "seo-operations",
+  "objectives": [
+    {
+      "id": "OBJ-SEO-001",
+      "title": "Verify website deployment state",
+      "status": "Planning",
+      "owner_agent": "seo-analyst",
+      "order": 1,
+      "dependencies": [],
+      "tasks": [
+        {
+          "id": "TASK-SEO-001",
+          "title": "Verify website deployment state",
+          "status": "open",
+          "assigned_to": "seo-analyst",
+          "priority": "high",
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "workflows": [
+            "competitor-monitoring",
+            "keyword-discovery"
+          ],
+          "agent_actions": [],
+          "created_at": "2026-05-19T04:54:53.878Z",
+          "updated_at": "2026-05-19T04:54:53.878Z"
+        }
+      ]
+    },
+    {
+      "id": "OBJ-SEO-002",
+      "title": "Identify MD/DC/VA competitor SEO footprint",
+      "status": "Planning",
+      "owner_agent": "competitor-monitor",
+      "order": 2,
+      "dependencies": [
+        "OBJ-SEO-001"
+      ],
+      "tasks": [
+        {
+          "id": "TASK-SEO-002",
+          "title": "Identify MD/DC/VA competitor SEO footprint",
+          "status": "open",
+          "assigned_to": "competitor-monitor",
+          "priority": "medium",
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "workflows": [
+            "competitor-monitoring",
+            "keyword-discovery"
+          ],
+          "agent_actions": [],
+          "created_at": "2026-05-19T04:54:53.878Z",
+          "updated_at": "2026-05-19T04:54:53.878Z"
+        }
+      ]
+    },
+    {
+      "id": "OBJ-SEO-003",
+      "title": "Build keyword universe for van upfitting services",
+      "status": "Planning",
+      "owner_agent": "keyword-research-agent",
+      "order": 3,
+      "dependencies": [
+        "OBJ-SEO-002"
+      ],
+      "tasks": [
+        {
+          "id": "TASK-SEO-003",
+          "title": "Build keyword universe for van upfitting services",
+          "status": "open",
+          "assigned_to": "keyword-research-agent",
+          "priority": "medium",
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "workflows": [
+            "competitor-monitoring",
+            "keyword-discovery"
+          ],
+          "agent_actions": [],
+          "created_at": "2026-05-19T04:54:53.878Z",
+          "updated_at": "2026-05-19T04:54:53.878Z"
+        }
+      ]
+    },
+    {
+      "id": "OBJ-SEO-004",
+      "title": "Draft first local SEO page recommendations",
+      "status": "Planning",
+      "owner_agent": "local-seo-strategist",
+      "order": 4,
+      "dependencies": [
+        "OBJ-SEO-003"
+      ],
+      "tasks": [
+        {
+          "id": "TASK-SEO-004",
+          "title": "Draft first local SEO page recommendations",
+          "status": "open",
+          "assigned_to": "local-seo-strategist",
+          "priority": "medium",
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "workflows": [
+            "competitor-monitoring",
+            "keyword-discovery"
+          ],
+          "agent_actions": [],
+          "created_at": "2026-05-19T04:54:53.878Z",
+          "updated_at": "2026-05-19T04:54:53.878Z"
+        }
+      ]
+    },
+    {
+      "id": "OBJ-SEO-005",
+      "title": "Generate schema improvement checklist",
+      "status": "Planning",
+      "owner_agent": "schema-optimizer",
+      "order": 5,
+      "dependencies": [
+        "OBJ-SEO-004"
+      ],
+      "tasks": [
+        {
+          "id": "TASK-SEO-005",
+          "title": "Generate schema improvement checklist",
+          "status": "open",
+          "assigned_to": "schema-optimizer",
+          "priority": "medium",
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "workflows": [
+            "competitor-monitoring",
+            "keyword-discovery"
+          ],
+          "agent_actions": [],
+          "created_at": "2026-05-19T04:54:53.878Z",
+          "updated_at": "2026-05-19T04:54:53.878Z"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "total_objectives": 5,
+    "open_tasks": 5,
+    "completed_tasks": 0,
+    "blocked_tasks": 0
+  },
+  "updated_at": "2026-05-19T04:54:53.878Z"
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "ivanko.division.v1",
+  "id": "capital-upfitters",
+  "name": "Capital Upfitters",
+  "status": "active",
+  "purpose": "Fleet vehicle upfitting revenue engine",
+  "data_isolation": "strict",
+  "owner_agent": "rick",
+  "default_model": "openai-codex/gpt-5.5",
+  "permissions": {
+    "outbound_comms": "approval_required",
+    "pricing": "approval_required",
+    "spending": "approval_required",
+    "deployments": "approval_required",
+    "internal_tasks": "agent_allowed"
+  },
+  "memory_context": "divisions/capital-upfitters/memory",
+  "analytics_context": "divisions/capital-upfitters/analytics",
+  "mission_assignments": [
+    "seo-operations",
+    "social-media",
+    "lead-generation",
+    "fleet-outreach",
+    "competitor-intelligence",
+    "website-optimization",
+    "paid-ads-operations"
+  ],
+  "agent_routing": {
+    "primary": [
+      "rick"
+    ],
+    "specialists": [
+      "seo-analyst",
+      "keyword-research-agent",
+      "blog-writer",
+      "competitor-monitor",
+      "schema-optimizer",
+      "local-seo-strategist",
+      "content-strategist",
+      "instagram-specialist",
+      "facebook-ads-agent",
+      "trend-monitor",
+      "video-script-agent",
+      "engagement-analyst",
+      "fleet-outreach-agent",
+      "qualification-agent",
+      "crm-enrichment-agent",
+      "offer-strategist",
+      "dealer-research-agent",
+      "message-drafter",
+      "competitor-research-agent",
+      "pricing-strategist",
+      "operations-planner",
+      "web-architect",
+      "conversion-analyst",
+      "copywriter",
+      "paid-ads-agent",
+      "landing-page-analyst",
+      "budget-monitor"
+    ]
+  },
+  "settings": {
+    "quiet_hours": true,
+    "approval_controlled_autonomy": true
+  },
+  "created_at": "2026-05-19T04:54:53.878Z",
+  "updated_at": "2026-05-19T04:54:53.878Z",
+  "deleted_at": null
+}

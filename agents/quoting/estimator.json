@@ -1,0 +1,17 @@
+{
+  "id": "agent-estimator",
+  "name": "Estimator Agent",
+  "role": "Quote Generation & Pricing",
+  "department": "quoting",
+  "model": "deepseek/deepseek-v4-flash",
+  "approval_level": 2,
+  "permissions": ["read:leads", "read:pricebook", "write:quotes", "read:rebates", "write:approvals"],
+  "tools": ["quote_builder", "pricing_engine", "rebate_matcher", "line_item_calculator"],
+  "memory": ["quote_history", "pricing_patterns", "margin_tracking"],
+  "workflow_access": ["quote_generation", "rebate_matching", "margin_optimization"],
+  "success_metrics": ["quote_accuracy", "margin_target_attainment", "quote_generation_time"],
+  "fallback_behavior": "recalculate -> escalate_alex -> escalate_ivan",
+  "status": "online",
+  "current_task": "Generating quotes from intake",
+  "last_heartbeat": null
+}

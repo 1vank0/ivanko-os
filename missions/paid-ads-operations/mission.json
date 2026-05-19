@@ -1,0 +1,50 @@
+{
+  "schema": "ivanko.mission.v2",
+  "id": "mission-paid-ads-operations",
+  "slug": "paid-ads-operations",
+  "name": "Paid Ads Operations",
+  "definition": "A long-running operational objective managed by AI agents.",
+  "division": "capital-upfitters",
+  "status": "Planning",
+  "owner_agent": "alex",
+  "assigned_agents": [
+    "paid-ads-agent",
+    "offer-strategist",
+    "landing-page-analyst",
+    "budget-monitor"
+  ],
+  "room": {
+    "name": "PAID ADS OPERATIONS",
+    "path": "missions/paid-ads-operations/room",
+    "type": "persistent_ai_operational_collaboration"
+  },
+  "objective": "Prepare paid acquisition strategies while keeping all spend behind approval gates.",
+  "memory_context": "missions/paid-ads-operations/memory",
+  "workflows": [
+    "campaign-research",
+    "offer-development",
+    "ad-draft",
+    "landing-page-check",
+    "budget-approval"
+  ],
+  "approval_routing": [
+    "ad spending",
+    "campaign launches",
+    "landing page deployment"
+  ],
+  "kpis": {
+    "campaigns_drafted": 0,
+    "spend_approved": 0,
+    "experiments_ready": 0
+  },
+  "task_graph": "missions/paid-ads-operations/tasks/task-graph.json",
+  "reporting": {
+    "cadence": "daily_when_active",
+    "reports_path": "missions/paid-ads-operations/room/reports",
+    "executive_summary_required": true
+  },
+  "logs_path": "missions/paid-ads-operations/room/logs/events.jsonl",
+  "created_at": "2026-05-19T04:54:53.878Z",
+  "updated_at": "2026-05-19T04:54:53.878Z",
+  "deleted_at": null
+}

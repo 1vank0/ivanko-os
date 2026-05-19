@@ -1,0 +1,74 @@
+{
+  "schema": "ivanko.task_graph.v1",
+  "mission_id": "mission-new-venture-builder",
+  "mission_slug": "new-venture-builder",
+  "objectives": [
+    {
+      "id": "OBJ-NV-001",
+      "title": "Create home-services research framework",
+      "status": "Planning",
+      "owner_agent": "venture-research-agent",
+      "order": 1,
+      "dependencies": [],
+      "tasks": [
+        {
+          "id": "TASK-NV-001",
+          "title": "Create home-services research framework",
+          "status": "open",
+          "assigned_to": "venture-research-agent",
+          "priority": "high",
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "rick"
+          },
+          "workflows": [
+            "competition-research",
+            "local-market-analysis"
+          ],
+          "agent_actions": [],
+          "created_at": "2026-05-19T04:54:53.878Z",
+          "updated_at": "2026-05-19T04:54:53.878Z"
+        }
+      ]
+    },
+    {
+      "id": "OBJ-NV-002",
+      "title": "Define executive launch report template",
+      "status": "Planning",
+      "owner_agent": "operations-planner",
+      "order": 2,
+      "dependencies": [
+        "OBJ-NV-001"
+      ],
+      "tasks": [
+        {
+          "id": "TASK-NV-002",
+          "title": "Define executive launch report template",
+          "status": "open",
+          "assigned_to": "operations-planner",
+          "priority": "medium",
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "rick"
+          },
+          "workflows": [
+            "competition-research",
+            "local-market-analysis"
+          ],
+          "agent_actions": [],
+          "created_at": "2026-05-19T04:54:53.878Z",
+          "updated_at": "2026-05-19T04:54:53.878Z"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "total_objectives": 2,
+    "open_tasks": 2,
+    "completed_tasks": 0,
+    "blocked_tasks": 0
+  },
+  "updated_at": "2026-05-19T04:54:53.878Z"
+}

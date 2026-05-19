@@ -1,0 +1,47 @@
+{
+  "schema": "ivanko.mission.v3",
+  "id": "mission-seo-mission-d32b",
+  "slug": "seo-mission-d32b",
+  "name": "SEO Mission",
+  "type": "SEO",
+  "definition": "A long-running operational objective managed by AI agents.",
+  "division": "capital-upfitters",
+  "status": "Planning",
+  "priority": "medium",
+  "due_date": null,
+  "owner_agent": "jeff",
+  "assigned_agents": [
+    "seo-analyst",
+    "keyword-research-agent",
+    "competitor-monitor",
+    "schema-optimizer",
+    "local-seo-strategist"
+  ],
+  "tools_needed": [],
+  "approval_routing": [
+    "outbound actions",
+    "spend",
+    "publishing",
+    "deployments"
+  ],
+  "success_criteria": "Operator-defined success criteria; refine in mission brief.",
+  "objective": "SEO mission: Capital Upfitters to improve bedliner pages.",
+  "starting_prompt": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+  "room": {
+    "name": "SEO MISSION ROOM",
+    "path": "missions/seo-mission-d32b/room",
+    "type": "persistent_ai_operational_collaboration"
+  },
+  "memory_context": "missions/seo-mission-d32b/memory",
+  "workflows": [],
+  "task_graph": "missions/seo-mission-d32b/tasks/task-graph.json",
+  "reporting": {
+    "cadence": "on_change_and_daily_when_active",
+    "reports_path": "missions/seo-mission-d32b/room/reports",
+    "executive_summary_required": true
+  },
+  "logs_path": "missions/seo-mission-d32b/room/logs/events.jsonl",
+  "created_at": "2026-05-19T05:33:48.186Z",
+  "updated_at": "2026-05-19T05:33:48.186Z",
+  "deleted_at": null
+}

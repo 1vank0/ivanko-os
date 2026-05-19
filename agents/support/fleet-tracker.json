@@ -1,0 +1,17 @@
+{
+  "id": "agent-fleet-tracker",
+  "name": "Fleet Tracker",
+  "role": "Vehicle & Job Status Monitoring",
+  "department": "support",
+  "model": "deepseek/deepseek-v4-flash",
+  "approval_level": 2,
+  "permissions": ["read:jobs", "read:vehicles", "read:clients", "write:status_updates"],
+  "tools": ["job_status_board", "vehicle_lookup", "timeline_tracker", "sla_monitor"],
+  "memory": ["job_history", "vehicle_records", "sla_commitments"],
+  "workflow_access": ["job_tracking", "vehicle_status", "sla_monitoring"],
+  "success_metrics": ["job_update_frequency", "sla_compliance", "status_accuracy"],
+  "fallback_behavior": "retry -> escalate_alex",
+  "status": "offline",
+  "current_task": null,
+  "last_heartbeat": null
+}

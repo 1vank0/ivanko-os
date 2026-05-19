@@ -1,0 +1,136 @@
+{
+  "schema": "ivanko.task_graph.v1",
+  "mission_id": "mission-social-media",
+  "mission_slug": "social-media",
+  "objectives": [
+    {
+      "id": "OBJ-SOC-001",
+      "title": "Define Capital Upfitters content pillars",
+      "status": "Planning",
+      "owner_agent": "content-strategist",
+      "order": 1,
+      "dependencies": [],
+      "tasks": [
+        {
+          "id": "TASK-SOC-001",
+          "title": "Define Capital Upfitters content pillars",
+          "status": "open",
+          "assigned_to": "content-strategist",
+          "priority": "high",
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "gary"
+          },
+          "workflows": [
+            "content-idea-generation",
+            "trend-monitoring"
+          ],
+          "agent_actions": [],
+          "created_at": "2026-05-19T04:54:53.878Z",
+          "updated_at": "2026-05-19T04:54:53.878Z"
+        }
+      ]
+    },
+    {
+      "id": "OBJ-SOC-002",
+      "title": "Create first 14-day draft calendar",
+      "status": "Planning",
+      "owner_agent": "content-strategist",
+      "order": 2,
+      "dependencies": [
+        "OBJ-SOC-001"
+      ],
+      "tasks": [
+        {
+          "id": "TASK-SOC-002",
+          "title": "Create first 14-day draft calendar",
+          "status": "open",
+          "assigned_to": "content-strategist",
+          "priority": "medium",
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "gary"
+          },
+          "workflows": [
+            "content-idea-generation",
+            "trend-monitoring"
+          ],
+          "agent_actions": [],
+          "created_at": "2026-05-19T04:54:53.878Z",
+          "updated_at": "2026-05-19T04:54:53.878Z"
+        }
+      ]
+    },
+    {
+      "id": "OBJ-SOC-003",
+      "title": "Monitor local fleet/contractor trends",
+      "status": "Planning",
+      "owner_agent": "trend-monitor",
+      "order": 3,
+      "dependencies": [
+        "OBJ-SOC-002"
+      ],
+      "tasks": [
+        {
+          "id": "TASK-SOC-003",
+          "title": "Monitor local fleet/contractor trends",
+          "status": "open",
+          "assigned_to": "trend-monitor",
+          "priority": "medium",
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "gary"
+          },
+          "workflows": [
+            "content-idea-generation",
+            "trend-monitoring"
+          ],
+          "agent_actions": [],
+          "created_at": "2026-05-19T04:54:53.878Z",
+          "updated_at": "2026-05-19T04:54:53.878Z"
+        }
+      ]
+    },
+    {
+      "id": "OBJ-SOC-004",
+      "title": "Draft short-form vehicle upfit video scripts",
+      "status": "Planning",
+      "owner_agent": "video-script-agent",
+      "order": 4,
+      "dependencies": [
+        "OBJ-SOC-003"
+      ],
+      "tasks": [
+        {
+          "id": "TASK-SOC-004",
+          "title": "Draft short-form vehicle upfit video scripts",
+          "status": "open",
+          "assigned_to": "video-script-agent",
+          "priority": "medium",
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "gary"
+          },
+          "workflows": [
+            "content-idea-generation",
+            "trend-monitoring"
+          ],
+          "agent_actions": [],
+          "created_at": "2026-05-19T04:54:53.878Z",
+          "updated_at": "2026-05-19T04:54:53.878Z"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "total_objectives": 4,
+    "open_tasks": 4,
+    "completed_tasks": 0,
+    "blocked_tasks": 0
+  },
+  "updated_at": "2026-05-19T04:54:53.878Z"
+}

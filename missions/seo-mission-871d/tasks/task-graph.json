@@ -1,0 +1,174 @@
+{
+  "schema": "ivanko.task_graph.v1",
+  "mission_id": "mission-seo-mission-871d",
+  "mission_slug": "seo-mission-871d",
+  "objectives": [
+    {
+      "id": "OBJ-36fd4eab",
+      "title": "SEO mission: Capital Upfitters to improve bedliner pages.",
+      "status": "planning",
+      "owner_agent": "jeff",
+      "order": 1,
+      "dependencies": [],
+      "tasks": [
+        {
+          "id": "TASK-2817d0a7",
+          "title": "Audit current bedliner/service page opportunity",
+          "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+          "status": "queued",
+          "priority": "high",
+          "assigned_agent": "seo-analyst",
+          "assigned_to": "seo-analyst",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T05:34:23.063Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:34:23.063Z",
+          "updated_at": "2026-05-19T05:34:23.063Z"
+        },
+        {
+          "id": "TASK-f733af25",
+          "title": "Build keyword map",
+          "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+          "status": "queued",
+          "priority": "medium",
+          "assigned_agent": "keyword-research-agent",
+          "assigned_to": "keyword-research-agent",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T05:34:23.064Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:34:23.064Z",
+          "updated_at": "2026-05-19T05:34:23.064Z"
+        },
+        {
+          "id": "TASK-c4597411",
+          "title": "Compare top competitors",
+          "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+          "status": "queued",
+          "priority": "medium",
+          "assigned_agent": "competitor-monitor",
+          "assigned_to": "competitor-monitor",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T05:34:23.065Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:34:23.065Z",
+          "updated_at": "2026-05-19T05:34:23.065Z"
+        },
+        {
+          "id": "TASK-58067fff",
+          "title": "Draft page/content recommendations",
+          "description": "Create an SEO mission for Capital Upfitters to improve bedliner pages.",
+          "status": "queued",
+          "priority": "medium",
+          "assigned_agent": "schema-optimizer",
+          "assigned_to": "schema-optimizer",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T05:34:23.065Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:34:23.065Z",
+          "updated_at": "2026-05-19T05:34:23.065Z"
+        },
+        {
+          "id": "TASK-782d0a89",
+          "title": "Have Local SEO Strategist generate Rockville page recommendations",
+          "description": "Have Local SEO Strategist generate Rockville page recommendations",
+          "status": "queued",
+          "priority": "medium",
+          "assigned_agent": "local-seo-strategist",
+          "assigned_to": "local-seo-strategist",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "jeff"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T05:34:23.078Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:34:23.078Z",
+          "updated_at": "2026-05-19T05:34:23.078Z"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "total_objectives": 1,
+    "open_tasks": 5,
+    "completed_tasks": 0,
+    "blocked_tasks": 0
+  },
+  "updated_at": "2026-05-19T05:34:23.078Z"
+}

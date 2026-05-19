@@ -1,0 +1,144 @@
+{
+  "schema": "ivanko.task_graph.v1",
+  "mission_id": "mission-new-venture-mission-dd2a",
+  "mission_slug": "new-venture-mission-dd2a",
+  "objectives": [
+    {
+      "id": "OBJ-10e74178",
+      "title": "new HVAC venture research mission.",
+      "status": "planning",
+      "owner_agent": "rick",
+      "order": 1,
+      "dependencies": [],
+      "tasks": [
+        {
+          "id": "TASK-286a50a0",
+          "title": "Research local market",
+          "description": "Create a new HVAC venture research mission.",
+          "status": "queued",
+          "priority": "high",
+          "assigned_agent": "venture-research-agent",
+          "assigned_to": "venture-research-agent",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "rick"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T05:33:16.243Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:33:16.243Z",
+          "updated_at": "2026-05-19T05:33:16.243Z"
+        },
+        {
+          "id": "TASK-799217f5",
+          "title": "Identify high-margin services",
+          "description": "Create a new HVAC venture research mission.",
+          "status": "queued",
+          "priority": "medium",
+          "assigned_agent": "local-market-analyst",
+          "assigned_to": "local-market-analyst",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "rick"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T05:33:16.243Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:33:16.243Z",
+          "updated_at": "2026-05-19T05:33:16.243Z"
+        },
+        {
+          "id": "TASK-6c19fc1b",
+          "title": "Draft launch blueprint",
+          "description": "Create a new HVAC venture research mission.",
+          "status": "queued",
+          "priority": "medium",
+          "assigned_agent": "brand-strategist",
+          "assigned_to": "brand-strategist",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "rick"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T05:33:16.244Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:33:16.244Z",
+          "updated_at": "2026-05-19T05:33:16.244Z"
+        },
+        {
+          "id": "TASK-466e0837",
+          "title": "Check licensing requirements",
+          "description": "Create a new HVAC venture research mission.",
+          "status": "queued",
+          "priority": "medium",
+          "assigned_agent": "web-architect",
+          "assigned_to": "web-architect",
+          "model_route": "critical_reasoning",
+          "model_id": "openai-codex/gpt-5.5",
+          "dependency_ids": [],
+          "retry_count": 0,
+          "escalation": {
+            "after_failed_attempts": 2,
+            "to": "rick"
+          },
+          "output": null,
+          "logs": [
+            {
+              "timestamp": "2026-05-19T05:33:16.244Z",
+              "event": "task_created",
+              "by": "rick"
+            }
+          ],
+          "next_action": "Run or refine task",
+          "workflows": [],
+          "agent_actions": [],
+          "created_at": "2026-05-19T05:33:16.244Z",
+          "updated_at": "2026-05-19T05:33:16.244Z"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "total_objectives": 1,
+    "open_tasks": 4,
+    "completed_tasks": 0,
+    "blocked_tasks": 0
+  },
+  "updated_at": "2026-05-19T05:33:16.244Z"
+}

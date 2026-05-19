@@ -1,0 +1,153 @@
+{
+  "routing": {
+    "fast_cheap": {
+      "description": "Quick lookups, simple formatting, routine responses",
+      "primary": "deepseek/deepseek-v4-flash",
+      "fallback": "google/gemini-3-flash"
+    },
+    "critical_reasoning": {
+      "description": "Quotes, approvals, client communications, analysis",
+      "primary": "openai-codex/gpt-5.5",
+      "fallback": "anthropic/claude-sonnet-4-6"
+    },
+    "large_planning": {
+      "description": "Workflow design, strategy, architecture decisions",
+      "primary": "openai-codex/gpt-5.5",
+      "fallback": "anthropic/claude-opus-4-6"
+    },
+    "local_private": {
+      "description": "Sensitive data, offline-capable tasks",
+      "primary": "ollama/glm4:9b",
+      "fallback": "deepseek/deepseek-v4-flash"
+    },
+    "code_generation": {
+      "description": "Code review, debugging, implementation",
+      "primary": "openai-codex/gpt-5.5",
+      "fallback": "anthropic/claude-sonnet-4-6"
+    }
+  },
+  "agent_defaults": {
+    "rick": "large_planning",
+    "ivan": "critical_reasoning",
+    "alex": "critical_reasoning",
+    "jeff": "large_planning",
+    "gary": "critical_reasoning",
+    "ray": "fast_cheap",
+    "intake": "fast_cheap",
+    "estimator": "critical_reasoning",
+    "rebate-analyst": "fast_cheap",
+    "inbox-monitor": "critical_reasoning",
+    "fleet-tracker": "fast_cheap",
+    "heartbeat": "fast_cheap",
+    "workflow-engine": "fast_cheap",
+    "quotes-bot": "fast_cheap"
+  },
+  "task_routes": {
+    "quote_generation": "critical_reasoning",
+    "lead_normalization": "fast_cheap",
+    "pipeline_scan": "fast_cheap",
+    "approval_notification": "fast_cheap",
+    "email_drafting": "critical_reasoning",
+    "content_creation": "critical_reasoning",
+    "system_health_check": "fast_cheap",
+    "workflow_design": "large_planning",
+    "code_review": "code_generation",
+    "seo_analysis": "critical_reasoning"
+  },
+  "models": {
+    "deepseek/deepseek-v4-flash": {
+      "provider": "DeepSeek",
+      "display": "DeepSeek V4 Flash",
+      "cost": "low",
+      "context": 131072,
+      "routing": [
+        "fast_cheap",
+        "code_generation"
+      ],
+      "status": "active",
+      "requires_auth": false
+    },
+    "anthropic/claude-sonnet-4-6": {
+      "provider": "Anthropic",
+      "display": "Claude Sonnet 4.6",
+      "cost": "medium",
+      "context": 200000,
+      "routing": [
+        "critical_reasoning",
+        "code_generation"
+      ],
+      "status": "active",
+      "requires_auth": true
+    },
+    "anthropic/claude-opus-4-6": {
+      "provider": "Anthropic",
+      "display": "Claude Opus 4.6",
+      "cost": "high",
+      "context": 200000,
+      "routing": [
+        "large_planning",
+        "critical_reasoning"
+      ],
+      "status": "active",
+      "requires_auth": true
+    },
+    "google/gemini-3-flash": {
+      "provider": "Google",
+      "display": "Gemini 3 Flash",
+      "cost": "medium",
+      "context": 1000000,
+      "routing": [
+        "fast_cheap"
+      ],
+      "status": "active",
+      "requires_auth": true
+    },
+    "ollama/glm4:9b": {
+      "provider": "Ollama (Local)",
+      "display": "GLM4 9B",
+      "cost": "free",
+      "context": 32768,
+      "routing": [
+        "local_private"
+      ],
+      "status": "active",
+      "requires_auth": false
+    },
+    "openai/gpt-4o": {
+      "provider": "OpenAI",
+      "display": "GPT-4o",
+      "cost": "medium",
+      "context": 128000,
+      "routing": [
+        "critical_reasoning",
+        "code_generation"
+      ],
+      "status": "inactive",
+      "requires_auth": true
+    },
+    "openai/gpt-4o-mini": {
+      "provider": "OpenAI",
+      "display": "GPT-4o Mini",
+      "cost": "low",
+      "context": 128000,
+      "routing": [
+        "fast_cheap"
+      ],
+      "status": "inactive",
+      "requires_auth": true
+    },
+    "openai-codex/gpt-5.5": {
+      "provider": "OpenAI Codex",
+      "display": "GPT-5.5 (Codex)",
+      "cost": "medium",
+      "context": 272000,
+      "routing": [
+        "critical_reasoning",
+        "code_generation",
+        "large_planning"
+      ],
+      "status": "active",
+      "requires_auth": true
+    }
+  }
+}

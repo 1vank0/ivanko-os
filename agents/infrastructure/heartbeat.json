@@ -1,0 +1,17 @@
+{
+  "id": "agent-heartbeat",
+  "name": "Heartbeat Monitor",
+  "role": "System Health & Uptime Monitoring",
+  "department": "infrastructure",
+  "model": "deepseek/deepseek-v4-flash",
+  "approval_level": 1,
+  "permissions": ["read:health", "read:queues", "read:engine_state"],
+  "tools": ["health_checker", "queue_scanner", "alert_dispatcher"],
+  "memory": ["heartbeat_history", "uptime_log"],
+  "workflow_access": ["health_checks"],
+  "success_metrics": ["uptime_percentage", "alert_response_time"],
+  "fallback_behavior": "retry -> escalate_rick",
+  "status": "online",
+  "current_task": "System health monitoring (every 30m)",
+  "last_heartbeat": null
+}

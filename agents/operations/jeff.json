@@ -1,0 +1,17 @@
+{
+  "id": "agent-jeff",
+  "name": "Jeff",
+  "role": "Pipeline Operations Manager",
+  "department": "operations",
+  "model": "deepseek/deepseek-v4-flash",
+  "approval_level": 3,
+  "permissions": ["read:workflows", "read:queues", "read:pipeline_state", "execute:workflows", "write:audit"],
+  "tools": ["workflow_engine", "pipeline_scanner", "cron_scheduler", "queue_monitor"],
+  "memory": ["workflow_runs", "pipeline_state", "queue_history"],
+  "workflow_access": ["pipeline_scan", "workflow_execution", "health_checks"],
+  "success_metrics": ["workflow_completion_rate", "pipeline_uptime", "failed_run_recovery"],
+  "fallback_behavior": "retry_workflow -> escalate_alex -> escalate_rick",
+  "status": "online",
+  "current_task": "Pipeline health monitoring (every 30m scan)",
+  "last_heartbeat": null
+}

@@ -1,0 +1,49 @@
+{
+  "schema": "ivanko.mission.v2",
+  "id": "mission-fleet-outreach",
+  "slug": "fleet-outreach",
+  "name": "Fleet Outreach",
+  "definition": "A long-running operational objective managed by AI agents.",
+  "division": "capital-upfitters",
+  "status": "Planning",
+  "owner_agent": "alex",
+  "assigned_agents": [
+    "fleet-outreach-agent",
+    "dealer-research-agent",
+    "message-drafter",
+    "qualification-agent"
+  ],
+  "room": {
+    "name": "FLEET OUTREACH WAR ROOM",
+    "path": "missions/fleet-outreach/room",
+    "type": "persistent_ai_operational_collaboration"
+  },
+  "objective": "Build a repeatable approval-controlled outreach operation to commercial fleets and dealers.",
+  "memory_context": "missions/fleet-outreach/memory",
+  "workflows": [
+    "fleet-list-building",
+    "dealer-research",
+    "message-drafting",
+    "approval-routing",
+    "follow-up-planning"
+  ],
+  "approval_routing": [
+    "outbound outreach",
+    "dealer communications"
+  ],
+  "kpis": {
+    "fleets_identified": 0,
+    "drafts_ready": 0,
+    "approvals_pending": 0
+  },
+  "task_graph": "missions/fleet-outreach/tasks/task-graph.json",
+  "reporting": {
+    "cadence": "daily_when_active",
+    "reports_path": "missions/fleet-outreach/room/reports",
+    "executive_summary_required": true
+  },
+  "logs_path": "missions/fleet-outreach/room/logs/events.jsonl",
+  "created_at": "2026-05-19T04:54:53.878Z",
+  "updated_at": "2026-05-19T04:54:53.878Z",
+  "deleted_at": null
+}

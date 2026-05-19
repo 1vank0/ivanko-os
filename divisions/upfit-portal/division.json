@@ -1,0 +1,40 @@
+{
+  "schema": "ivanko.division.v1",
+  "id": "upfit-portal",
+  "name": "Upfit Portal",
+  "status": "build",
+  "purpose": "Dealer/consumer upfit platform",
+  "data_isolation": "strict",
+  "owner_agent": "rick",
+  "default_model": "openai-codex/gpt-5.5",
+  "permissions": {
+    "outbound_comms": "approval_required",
+    "pricing": "approval_required",
+    "spending": "approval_required",
+    "deployments": "approval_required",
+    "internal_tasks": "agent_allowed"
+  },
+  "memory_context": "divisions/upfit-portal/memory",
+  "analytics_context": "divisions/upfit-portal/analytics",
+  "mission_assignments": [
+    "market-expansion"
+  ],
+  "agent_routing": {
+    "primary": [
+      "rick"
+    ],
+    "specialists": [
+      "market-research-agent",
+      "competitor-research-agent",
+      "pricing-strategist",
+      "partnership-scout"
+    ]
+  },
+  "settings": {
+    "quiet_hours": true,
+    "approval_controlled_autonomy": true
+  },
+  "created_at": "2026-05-19T04:54:53.878Z",
+  "updated_at": "2026-05-19T04:54:53.878Z",
+  "deleted_at": null
+}

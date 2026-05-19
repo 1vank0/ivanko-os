@@ -1,0 +1,48 @@
+{
+  "schema": "ivanko.mission.v2",
+  "id": "mission-website-optimization",
+  "slug": "website-optimization",
+  "name": "Website Optimization",
+  "definition": "A long-running operational objective managed by AI agents.",
+  "division": "capital-upfitters",
+  "status": "Planning",
+  "owner_agent": "jeff",
+  "assigned_agents": [
+    "web-architect",
+    "conversion-analyst",
+    "seo-analyst",
+    "copywriter"
+  ],
+  "room": {
+    "name": "WEBSITE OPTIMIZATION ROOM",
+    "path": "missions/website-optimization/room",
+    "type": "persistent_ai_operational_collaboration"
+  },
+  "objective": "Improve site structure, conversion, technical readiness, and SEO once production site is live.",
+  "memory_context": "missions/website-optimization/memory",
+  "workflows": [
+    "technical-audit",
+    "conversion-audit",
+    "copy-review",
+    "deployment-approval"
+  ],
+  "approval_routing": [
+    "site deployments",
+    "major copy changes"
+  ],
+  "kpis": {
+    "audits_completed": 0,
+    "recommendations": 0,
+    "approved_changes": 0
+  },
+  "task_graph": "missions/website-optimization/tasks/task-graph.json",
+  "reporting": {
+    "cadence": "daily_when_active",
+    "reports_path": "missions/website-optimization/room/reports",
+    "executive_summary_required": true
+  },
+  "logs_path": "missions/website-optimization/room/logs/events.jsonl",
+  "created_at": "2026-05-19T04:54:53.878Z",
+  "updated_at": "2026-05-19T04:54:53.878Z",
+  "deleted_at": null
+}

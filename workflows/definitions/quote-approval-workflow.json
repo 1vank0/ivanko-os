@@ -1,0 +1,65 @@
+{
+  "name": "quote-approval-workflow",
+  "workflow_name": "quote-approval-workflow",
+  "description": "Simulate quote draft → approval queue → approval (should succeed)",
+  "agent": "estimator",
+  "max_retries": 2,
+  "steps": [
+    {
+      "name": "quote-drafted",
+      "step_name": "quote-drafted",
+      "description": "Estimator drafts quote for qualified lead",
+      "action": "simulate",
+      "actor": "estimator-agent",
+      "action_name": "quote_drafted",
+      "entity_type": "quote",
+      "entity_id": "QUOTE-2026-0513-001",
+      "queue": "pending_quotes",
+      "queue_action": "processing",
+      "details": "Quote drafted: Ford Transit 250 — Shelving (Adrian 152) $1,200, Cargo Rack (Weather Guard) $850, Labor $600 = $2,650 total",
+      "output": "QUOTE-2026-0513-001 drafted with 3 line items — total $2,650"
+    },
+    {
+      "name": "quote-to-approval",
+      "step_name": "quote-to-approval",
+      "description": "Send quote draft to approval queue for Ivan",
+      "action": "engine_event",
+      "actor": "estimator-agent",
+      "action_name": "approval_created",
+      "type": "approval",
+      "approval_id": "APPROVAL-QUOTE-2026-0513-001",
+      "approval_type": "quote",
+      "summary": "Quote approval: Ford Transit 250 upfit — $2,650",
+      "detail": "Lead: LEAD-2026-0513-001, Client: John Doe / ACME Fleet\nServices: Shelving + Cargo Rack\nLine items:\n- Adrian Steel 152 Shelving: $1,200\n- Weather Guard Cargo Rack: $850\n- Labor (8h @ $75): $600\nTotal: $2,650\nMargin: 38%",
+      "risk": "low",
+      "submitted_by": "estimator-agent",
+      "output": "Approval item created: APPROVAL-QUOTE-2026-0513-001"
+    },
+    {
+      "name": "approval-granted",
+      "step_name": "approval-granted",
+      "description": "Ivan reviews and approves the quote",
+      "action": "simulate",
+      "actor": "ivan",
+      "action_name": "quote_approved",
+      "entity_type": "approval",
+      "entity_id": "APPROVAL-QUOTE-2026-0513-001",
+      "details": "Ivan approved quote QUOTE-2026-0513-001 — Ford Transit 250 upfit",
+      "output": "Quote approved by Ivan"
+    },
+    {
+      "name": "quote-sent",
+      "step_name": "quote-sent",
+      "description": "Send approved quote to client",
+      "action": "simulate",
+      "actor": "engine",
+      "action_name": "quote_sent",
+      "entity_type": "quote",
+      "entity_id": "QUOTE-2026-0513-001",
+      "queue": "pending_quotes",
+      "queue_action": "completed",
+      "details": "Quote sent to john@acmefleet.com — awaiting client response",
+      "output": "QUOTE-2026-0513-001 sent to client"
+    }
+  ]
+}

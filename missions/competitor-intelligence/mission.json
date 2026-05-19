@@ -1,0 +1,48 @@
+{
+  "schema": "ivanko.mission.v2",
+  "id": "mission-competitor-intelligence",
+  "slug": "competitor-intelligence",
+  "name": "Competitor Intelligence",
+  "definition": "A long-running operational objective managed by AI agents.",
+  "division": "capital-upfitters",
+  "status": "Planning",
+  "owner_agent": "jeff",
+  "assigned_agents": [
+    "competitor-research-agent",
+    "pricing-strategist",
+    "seo-analyst",
+    "operations-planner"
+  ],
+  "room": {
+    "name": "COMPETITOR INTELLIGENCE CENTER",
+    "path": "missions/competitor-intelligence/room",
+    "type": "persistent_ai_operational_collaboration"
+  },
+  "objective": "Continuously track competitor positioning, pricing, services, SEO footprint, and market moves.",
+  "memory_context": "missions/competitor-intelligence/memory",
+  "workflows": [
+    "competitor-scan",
+    "pricing-monitor",
+    "positioning-analysis",
+    "seo-footprint-review",
+    "strategic-recommendation"
+  ],
+  "approval_routing": [
+    "strategic recommendation adoption"
+  ],
+  "kpis": {
+    "competitors_tracked": 0,
+    "insights_generated": 0,
+    "recommendations": 0
+  },
+  "task_graph": "missions/competitor-intelligence/tasks/task-graph.json",
+  "reporting": {
+    "cadence": "daily_when_active",
+    "reports_path": "missions/competitor-intelligence/room/reports",
+    "executive_summary_required": true
+  },
+  "logs_path": "missions/competitor-intelligence/room/logs/events.jsonl",
+  "created_at": "2026-05-19T04:54:53.878Z",
+  "updated_at": "2026-05-19T04:54:53.878Z",
+  "deleted_at": null
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "ivanko.mission.v2",
+  "id": "mission-seo-operations",
+  "slug": "seo-operations",
+  "name": "SEO Operations",
+  "definition": "A long-running operational objective managed by AI agents.",
+  "division": "capital-upfitters",
+  "status": "Planning",
+  "owner_agent": "jeff",
+  "assigned_agents": [
+    "seo-analyst",
+    "keyword-research-agent",
+    "blog-writer",
+    "competitor-monitor",
+    "schema-optimizer",
+    "local-seo-strategist"
+  ],
+  "room": {
+    "name": "SEO WAR ROOM",
+    "path": "missions/seo-operations/room",
+    "type": "persistent_ai_operational_collaboration"
+  },
+  "objective": "Build continuous SEO intelligence, content recommendations, local search coverage, schema quality, and ranking visibility for Capital Upfitters.",
+  "memory_context": "missions/seo-operations/memory",
+  "workflows": [
+    "competitor-monitoring",
+    "keyword-discovery",
+    "geo-aeo-opportunity-scan",
+    "content-recommendation",
+    "blog-draft",
+    "local-page-recommendation",
+    "schema-analysis",
+    "backlink-opportunity-scan",
+    "ranking-report"
+  ],
+  "approval_routing": [
+    "blog publishing",
+    "sitemap deployments",
+    "major SEO changes"
+  ],
+  "kpis": {
+    "keywords_ranked": 0,
+    "pages_indexed": 0,
+    "content_drafts": 0,
+    "seo_reports": 0,
+    "backlink_opportunities": 0
+  },
+  "task_graph": "missions/seo-operations/tasks/task-graph.json",
+  "reporting": {
+    "cadence": "daily_when_active",
+    "reports_path": "missions/seo-operations/room/reports",
+    "executive_summary_required": true
+  },
+  "logs_path": "missions/seo-operations/room/logs/events.jsonl",
+  "created_at": "2026-05-19T04:54:53.878Z",
+  "updated_at": "2026-05-19T04:54:53.878Z",
+  "deleted_at": null
+}

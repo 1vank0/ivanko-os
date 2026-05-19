@@ -1,0 +1,47 @@
+{
+  "name": "Agent Skill Validation",
+  "slug": "agent-skill-validate",
+  "business_id": "a0000000-0000-0000-0000-000000000001",
+  "description": "Validate an agent has the required capability before proceeding with a task",
+  "trigger_event": "skill_assigned",
+  "status": "active",
+  "version": 1,
+  "definition": [
+    {
+      "name": "Check Skill Forge Status",
+      "agent": "grove",
+      "action": "check_forge_status",
+      "timeout_ms": 5000,
+      "retry_count": 1,
+      "approval_required": false,
+      "description": "Look up skill forge_status from skills table"
+    },
+    {
+      "name": "If Observed Only: Block Agent",
+      "agent": "grove",
+      "action": "block_agent",
+      "timeout_ms": 5000,
+      "retry_count": 0,
+      "approval_required": false,
+      "description": "If forge_status=observed_only, agent cannot proceed — reports: 'Skill [name] is Observed Only — build required'"
+    },
+    {
+      "name": "Flag for Skill Build",
+      "agent": "approval-center",
+      "action": "submit_skill_request",
+      "timeout_ms": 5000,
+      "retry_count": 0,
+      "approval_required": true,
+      "description": "Submit to ivan: 'Skill [name] needs build. Approve PDB build ticket?'"
+    },
+    {
+      "name": "On Approval: Rick Builds",
+      "agent": "rick",
+      "action": "build_skill",
+      "timeout_ms": 300000,
+      "retry_count": 0,
+      "approval_required": false,
+      "description": "Rick receives ticket, builds executable skill, advances forge status"
+    }
+  ]
+}
