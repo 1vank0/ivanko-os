@@ -1,0 +1,27 @@
+{
+  "name": "ivanko-os",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "db:init": "bash scripts/init-dev-db.sh",
+    "api:dev": "node apps/api/src/server.mjs",
+    "web:dev": "python3 -m http.server 18892 --directory apps/web",
+    "local:start": "bash scripts/local-services.sh start",
+    "local:stop": "bash scripts/local-services.sh stop",
+    "local:status": "bash scripts/local-services.sh status",
+    "local:restart": "bash scripts/local-services.sh restart",
+    "health": "bash scripts/health-check.sh",
+    "backup:db": "bash scripts/backup-sqlite.sh",
+    "logs:rotate": "bash scripts/rotate-logs.sh",
+    "service:install": "bash scripts/install-launchd-service.sh write",
+    "service:install:load": "bash scripts/install-launchd-service.sh load",
+    "service:uninstall": "bash scripts/uninstall-launchd-service.sh",
+    "service:status": "bash scripts/launchd-status.sh",
+    "check": "node scripts/validate-phase1.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=26"
+  }
+}

@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IVANKO OS Mission Control</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <aside class="rail" aria-label="Mission Control navigation">
+      <div class="mark">IV</div>
+      <nav>
+        <a href="#command">Command</a>
+        <a href="#command-centers">Centers</a>
+        <a href="#readiness">Readiness</a>
+        <a href="#schedules">Schedules</a>
+        <a href="#budgets">Budgets</a>
+        <a href="#divisions">Divisions</a>
+        <a href="#missions">Missions</a>
+        <a href="#tasks">Tasks</a>
+        <a href="#agent-manual">Agent Manual</a>
+        <a href="#mission-workspace">Workspace</a>
+        <a href="#quotes">Quotes</a>
+        <a href="#growth">Growth</a>
+        <a href="#approvals">Approvals</a>
+        <a href="#leads">Leads</a>
+        <a href="#activity">Activity</a>
+      </nav>
+    </aside>
+
+    <section class="workspace">
+      <header class="hero" id="command">
+        <div>
+          <p class="eyebrow">Mission Control / Phase 1</p>
+          <h1>Real operating system. No fake cards.</h1>
+          <p class="copy">Every module below calls the local API and writes to the Phase 1 database: divisions, missions, leads, approvals, and audit events.</p>
+        </div>
+        <div class="status-panel">
+          <span class="pulse"></span>
+          <strong id="api-status">Checking API…</strong>
+          <small id="api-detail">localhost:18891</small>
+        </div>
+      </header>
+
+      <section class="grid metrics" aria-label="Live system metrics">
+        <article><span id="metric-divisions">0</span><small>Divisions</small></article>
+        <article><span id="metric-missions">0</span><small>Missions</small></article>
+        <article><span id="metric-leads">0</span><small>Leads</small></article>
+        <article><span id="metric-tasks">0</span><small>Open tasks</small></article>
+      </section>
+
+      <section class="panel command-center" id="agent-command-center">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Agent Command Center</p>
+            <h2>Operating runtime — not dashboard decoration</h2>
+          </div>
+          <button data-action="run-command-center-check">Run readiness check</button>
+        </div>
+        <div class="ops-metrics" id="ops-metrics"></div>
+        <div class="ops-grid">
+          <section class="column"><h3>Active agent sessions</h3><div id="ops-sessions"></div></section>
+          <section class="column"><h3>Tool calls / approvals</h3><div id="ops-tools"></div></section>
+          <section class="column"><h3>Memory / reflection</h3><div id="ops-memory"></div></section>
+          <section class="column"><h3>Runtime checks</h3><div id="ops-checks"></div></section>
+        </div>
+      </section>
+
+      <section class="panel command-center" id="command-centers">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Workspace → Command Center → Mission</p>
+            <h2>Real mission command wiring</h2>
+          </div>
+          <button data-action="refresh">Refresh real records</button>
+        </div>
+        <div class="form-grid">
+          <label>Workspace name <input id="workspace-name" value="Capital Upfitters" /></label>
+          <label>Workspace slug <input id="workspace-slug" value="capital-upfitters" /></label>
+          <label>Workspace type
+            <select id="workspace-type">
+              <option value="business">business</option>
+              <option value="platform">platform</option>
+              <option value="personal">personal</option>
+              <option value="venture_lab">venture_lab</option>
+            </select>
+          </label>
+          <label>Active workspace <select id="command-workspace"></select></label>
+        </div>
+        <div class="actions">
+          <button data-action="create-workspace">Create workspace</button>
+          <button data-action="run-workspace-reflection">Run reflection</button>
+        </div>
+        <div class="form-grid">
+          <label>Command center name <input id="command-center-name" value="SEO" /></label>
+          <label>Active command center <select id="command-center-select"></select></label>
+        </div>
+        <button data-action="create-command-center">Create command center</button>
+        <label>Mission goal <textarea id="command-mission-goal">Draft a real SEO mission for Capital Upfitters. Keep outputs draft-only and approval-gated.</textarea></label>
+        <div class="form-grid">
+          <label>Mission priority
+            <select id="command-mission-priority">
+              <option value="normal">normal</option>
+              <option value="high">high</option>
+              <option value="urgent">urgent</option>
+              <option value="low">low</option>
+            </select>
+          </label>
+          <label>Mission to operate <select id="command-mission-select"></select></label>
+        </div>
+        <div class="actions">
+          <button data-action="create-mission-from-goal">Create mission from goal</button>
+          <button data-action="generate-mission-plan">Generate plan</button>
+          <button data-action="run-mission-execution">Run safe execution loop</button>
+        </div>
+        <div class="workspace-detail command-detail">
+          <section class="column"><h3>Workspaces</h3><div id="workspace-list"></div></section>
+          <section class="column"><h3>Command centers</h3><div id="command-center-list"></div></section>
+          <section class="column"><h3>Mission execution runs</h3><div id="execution-run-list"></div></section>
+          <section class="column"><h3>Open loops / reflections</h3><div id="loop-reflection-list"></div></section>
+        </div>
+      </section>
+
+      <section class="panel command-center" id="readiness">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Production hardening</p>
+            <h2>Readiness checks</h2>
+          </div>
+          <button data-action="run-readiness-check">Run readiness check</button>
+        </div>
+        <p class="copy">Checks are generated from real database/runtime state: owner account, local API binding, CORS posture, workspace structure, risky tool gates, untrusted content, approvals, and execution queues.</p>
+        <div class="readiness-summary" id="readiness-summary"></div>
+        <div class="workspace-detail" id="readiness-board"></div>
+      </section>
+
+      <section class="panel command-center" id="schedules">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Scheduled operations</p>
+            <h2>Heartbeat + reflection cadence</h2>
+          </div>
+          <button data-action="run-scheduler-tick">Run due schedules</button>
+        </div>
+        <p class="copy">Schedules are local DB records. They run heartbeat summaries, workspace reflections, and readiness checks without sending external messages unless a later approved delivery step is added.</p>
+        <div class="form-grid">
+          <label>Workspace <select id="schedule-workspace"></select></label>
+          <label>Operation
+            <select id="schedule-operation-type">
+              <option value="heartbeat">heartbeat</option>
+              <option value="workspace_reflection">workspace_reflection</option>
+              <option value="readiness_check">readiness_check</option>
+            </select>
+          </label>
+          <label>Name <input id="schedule-name" value="Capital Upfitters heartbeat" /></label>
+          <label>Cadence minutes <input id="schedule-cadence" type="number" value="30" /></label>
+        </div>
+        <div class="actions">
+          <button data-action="create-schedule">Create schedule</button>
+          <button data-action="run-scheduler-tick-force">Run all active now</button>
+        </div>
+        <div class="workspace-detail">
+          <section class="column"><h3>Active schedules</h3><div id="schedule-list"></div></section>
+          <section class="column"><h3>Recent schedule runs</h3><div id="schedule-run-list"></div></section>
+          <section class="column"><h3>Heartbeat signal</h3><div id="heartbeat-signal-list"></div></section>
+          <section class="column"><h3>Reflection signal</h3><div id="reflection-signal-list"></div></section>
+        </div>
+      </section>
+
+      <section class="panel command-center" id="budgets">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Model usage / spend control</p>
+            <h2>Budget guardrails</h2>
+          </div>
+          <button data-action="refresh">Refresh budgets</button>
+        </div>
+        <div class="form-grid">
+          <label>Scope
+            <select id="budget-scope">
+              <option value="organization">organization</option>
+              <option value="workspace">workspace</option>
+              <option value="mission">mission</option>
+            </select>
+          </label>
+          <label>Workspace <select id="budget-workspace"></select></label>
+          <label>Mission <select id="budget-mission"></select></label>
+          <label>Period
+            <select id="budget-period">
+              <option value="daily">daily</option>
+              <option value="weekly">weekly</option>
+              <option value="monthly">monthly</option>
+              <option value="all_time">all_time</option>
+            </select>
+          </label>
+          <label>Name <input id="budget-name" value="Daily model spend guardrail" /></label>
+          <label>Budget cents <input id="budget-cents" type="number" value="500" /></label>
+        </div>
+        <button data-action="create-budget">Create budget guardrail</button>
+        <div class="workspace-detail">
+          <section class="column"><h3>Guardrails</h3><div id="budget-list"></div></section>
+          <section class="column"><h3>Usage by model</h3><div id="usage-total-list"></div></section>
+          <section class="column"><h3>Budget events</h3><div id="budget-event-list"></div></section>
+          <section class="column"><h3>Recent usage</h3><div id="usage-row-list"></div></section>
+        </div>
+      </section>
+
+      <section class="panel manual-panel" id="agent-manual">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Active IVANKO OS implementation sequence</p>
+            <h2>Build control board</h2>
+          </div>
+        </div>
+        <p class="copy">This board tracks only the active IVANKO OS implementation sequence backed by local API/database records.</p>
+        <div class="builder-console">
+          <div>
+            <p class="eyebrow">Build snapshot</p>
+            <h3>Record the current IVANKO OS sequence</h3>
+            <p class="builder-note">Saving writes the active implementation snapshot into the local IVANKO OS database and audit feed.</p>
+          </div>
+          <div class="builder-actions">
+            <button data-action="save-agent-build-profile">Save active snapshot</button>
+            <button data-action="seed-agent-build-steps">Seed active steps</button>
+          </div>
+          <div class="builder-output" id="agent-build-output"></div>
+        </div>
+        <div class="list" id="agent-build-profile-list"></div>
+        <div class="step-executor" id="agent-build-step-board"></div>
+        <div class="manual-tabs" role="tablist" aria-label="Agent manual tabs">
+          <button class="manual-tab active" data-action="manual-tab" data-manual-tab="build" role="tab" aria-selected="true">Active build</button>
+          <button class="manual-tab" data-action="manual-tab" data-manual-tab="production" role="tab" aria-selected="false">Production</button>
+          <button class="manual-tab" data-action="manual-tab" data-manual-tab="roadmap" role="tab" aria-selected="false">Roadmap</button>
+        </div>
+        <div class="manual-content" id="manual-content"></div>
+      </section>
+
+      <section class="panel" id="bootstrap">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">First-run control</p>
+            <h2>Bootstrap owner / login</h2>
+          </div>
+          <button data-action="login">Login</button>
+        </div>
+        <div class="form-grid">
+          <label>Email <input id="owner-email" value="ikobzei@example.com" /></label>
+          <label>Password <input id="owner-password" type="password" value="change-this-password" /></label>
+          <label>Owner name <input id="owner-name" value="Ivan" /></label>
+          <label>Organization <input id="org-name" value="IVANKO OS" /></label>
+        </div>
+        <div class="actions">
+          <button data-action="bootstrap-owner">Bootstrap owner</button>
+          <span id="active-user">No active user</span>
+        </div>
+      </section>
+
+      <section class="panel" id="growth">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">SEO / AEO / content engine</p>
+            <h2>Growth drafts</h2>
+          </div>
+        </div>
+        <div class="form-grid">
+          <label>Division <select id="growth-division"></select></label>
+          <label>City <input id="seo-city" value="Rockville" /></label>
+          <label>Target keyword <input id="seo-keyword" value="van shelving Rockville MD" /></label>
+          <label>Publish / schedule date <input id="content-date" type="date" /></label>
+        </div>
+        <label>SEO page title <input id="seo-title" value="Van Shelving Installation in Rockville, MD" /></label>
+        <label>Blog title <input id="blog-title" value="How Rockville Fleets Choose Van Shelving" /></label>
+        <label>Social draft <textarea id="social-draft">Draft: Capital Upfitters helps Maryland fleets organize vans with shelving, lighting, and cargo systems. Approval required before publishing.</textarea></label>
+        <div class="actions">
+          <button data-action="create-seo-page">Create SEO page draft</button>
+          <button data-action="create-blog-plan">Create blog plan</button>
+          <button data-action="create-social-post">Generate social post</button>
+        </div>
+        <div class="kanban" id="growth-board"></div>
+      </section>
+
+      <section class="two-col">
+        <article class="panel" id="divisions">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Operating units</p>
+              <h2>Create division</h2>
+            </div>
+            <button data-action="refresh">Refresh</button>
+          </div>
+          <label>Division name <input id="division-name" value="Capital Upfitters" /></label>
+          <label>Slug <input id="division-slug" value="capital-upfitters" /></label>
+          <label>Brand <input id="division-brand" value="Capital Upfitters" /></label>
+          <label>Website <input id="division-website" value="https://capitalupfitters.com" /></label>
+          <button data-action="create-division">Create division</button>
+          <div class="list" id="division-list"></div>
+        </article>
+
+        <article class="panel" id="missions">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Executable objective</p>
+              <h2>Create mission</h2>
+            </div>
+          </div>
+          <label>Division <select id="mission-division"></select></label>
+          <label>Objective <textarea id="mission-objective">Build Capital Upfitters city pages</textarea></label>
+          <label>Due date <input id="mission-due" type="date" /></label>
+          <button data-action="create-mission">Create mission</button>
+          <div class="list" id="mission-list"></div>
+        </article>
+      </section>
+
+      <section class="panel" id="tasks">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Mission execution</p>
+            <h2>Task board</h2>
+          </div>
+        </div>
+        <div class="form-grid">
+          <label>Division <select id="task-division"></select></label>
+          <label>Mission <select id="task-mission"></select></label>
+          <label>Assigned agent <select id="task-agent"></select></label>
+          <label>Due date <input id="task-due" type="date" /></label>
+        </div>
+        <label>Task title <input id="task-title" value="Draft first city page outline" /></label>
+        <label>Description <textarea id="task-description">Create a real task attached to a mission. No fake cards.</textarea></label>
+        <button data-action="create-task">Create task</button>
+        <div class="kanban" id="task-board"></div>
+      </section>
+
+      <section class="panel" id="mission-workspace">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Mission workspace</p>
+            <h2>Mission detail / agents / history</h2>
+          </div>
+          <button data-action="load-mission-workspace">Load workspace</button>
+        </div>
+        <div class="form-grid">
+          <label>Mission <select id="workspace-mission"></select></label>
+          <label>Assign agent <select id="workspace-agent"></select></label>
+        </div>
+        <label>Mission message <textarea id="workspace-message">Add an operator note to the mission chat.</textarea></label>
+        <div class="actions">
+          <button data-action="assign-agent-to-mission">Assign agent to mission</button>
+          <button data-action="add-mission-message">Add mission message</button>
+        </div>
+        <div class="workspace-detail" id="workspace-detail"></div>
+      </section>
+
+      <section class="panel" id="run-inspector">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Execution inspection</p>
+            <h2>Mission run / tools / approvals / untrusted outputs</h2>
+          </div>
+          <button data-action="refresh">Refresh inspection data</button>
+        </div>
+        <p class="copy">Select an execution run from the Command Center list. This panel shows the real linked steps, tool calls, approval records, and tool outputs. External content stays visibly wrapped as untrusted data.</p>
+        <div class="workspace-detail inspector-detail" id="run-detail"></div>
+      </section>
+
+      <section class="panel" id="quotes">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Capital Upfitters quoting</p>
+            <h2>Quote draft review</h2>
+          </div>
+        </div>
+        <div class="form-grid">
+          <label>Division <select id="quote-division"></select></label>
+          <label>Lead <select id="quote-lead"></select></label>
+          <label>Subtotal cents <input id="quote-subtotal" type="number" value="180000" /></label>
+          <label>Tax cents <input id="quote-tax" type="number" value="10800" /></label>
+        </div>
+        <label>Line item description <input id="quote-item-description" value="Shelving + lighting package" /></label>
+        <label>Assumptions <textarea id="quote-assumptions">Draft only. Requires Ivan approval before sending.</textarea></label>
+        <div class="actions">
+          <button data-action="create-quote-draft">Create quote draft</button>
+          <button data-action="send-selected-quote-approval">Send selected quote for approval</button>
+        </div>
+        <div class="list" id="quote-list"></div>
+      </section>
+
+      <section class="two-col">
+        <article class="panel" id="leads">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Revenue intake</p>
+              <h2>Submit lead</h2>
+            </div>
+          </div>
+          <label>Division <select id="lead-division"></select></label>
+          <label>Source <input id="lead-source" value="manual" /></label>
+          <label>Contact name <input id="lead-name" value="Test Fleet Client" /></label>
+          <label>Services <input id="lead-services" value="shelving, lighting" /></label>
+          <button data-action="submit-lead">Submit lead</button>
+          <div class="list" id="lead-list"></div>
+        </article>
+
+        <article class="panel" id="approvals">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Human control</p>
+              <h2>Approval center</h2>
+            </div>
+          </div>
+          <div class="list" id="approval-list"></div>
+        </article>
+      </section>
+
+      <section class="panel" id="activity">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Audit trail</p>
+            <h2>Activity feed</h2>
+          </div>
+        </div>
+        <div class="timeline" id="activity-list"></div>
+      </section>
+    </section>
+  </main>
+  <template id="empty-template"><p class="empty">No records yet. Create one above — this interface only shows real API/database records.</p></template>
+  <script src="./app.js" type="module"></script>
+</body>
+</html>
